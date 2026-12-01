@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://healthliteracy.m-vf.de/</loc><lastmod>2026-11-30</lastmod></url>
-<url><loc>https://healthliteracy.m-vf.de/studie/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://healthliteracy.m-vf.de/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://healthliteracy.m-vf.de/studie/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://healthliteracy.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://healthliteracy.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://healthliteracy.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://healthliteracy.m-vf.de/studie/43112029/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://healthliteracy.m-vf.de/studie/43109932/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://healthliteracy.m-vf.de/studie/43108992/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://healthliteracy.m-vf.de/studie/43103795/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://healthliteracy.m-vf.de/studie/43099517/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://healthliteracy.m-vf.de/studie/43096090/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://healthliteracy.m-vf.de/studie/43104523/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://healthliteracy.m-vf.de/studie/43099672/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://healthliteracy.m-vf.de/studie/43091664/</loc><lastmod>2026-11-30</lastmod></url>
