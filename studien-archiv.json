@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43206832",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Stifjell K et al.",
+  "pubdate": "29.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12889-026-29640-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, vergleichbares Versicherungssystem; kritische Bewertungsfähigkeiten sind zentrale Zielgruppe für Interventionen.",
+  "title": "Bewertung von Gesundheitsinformation ist schwerer als das Finden: Daten zu Health Literacy von jungen Erwachsenen",
+  "sum": "Querschnittstudie mit 538 jungen Erwachsenen (Durchschnittsalter 27 Jahre) in Norwegen zur Messung von Health Literacy mittels HLS-Q12-NO und Analyse von Unterschieden beim Verstehen und Bewerten von Gesundheitsinformation nach Geschlecht, Bildung und sozioökonomischem Status.",
+  "result": "21 % zeigten niedrige Health Literacy (Level 1-2). Das Bewerten von Gesundheitsinformation war konsistent schwieriger als das Finden (p<0,001). Besonders schwierig war die Beurteilung von Behandlungsoptionen (35,6 % Schwierigkeitsrate). Wahrgenommene Schwierigkeit korrelierte stark mit Health Literacy Level (ε²=0,315–0,464). Signifikante Unterschiede fanden sich nach Geschlecht, Bildung und finanzieller Situation (alle p≤0,012).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43206660",
+  "journal": "J Obstet Gynaecol Res",
+  "year": "2026",
+  "author": "Rodrigues R et al.",
+  "pubdate": "Dez. 2026",
+  "added": "17.12.2026",
+  "doi": "10.1111/jog.70642",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Portugal, europäisches System; verständliche schriftliche Materialien sind sprachgebunden, aber Gestaltungsprinzipien auf deutschsprachige Geburtsvorbereitungsmaterialien übertragbar.",
+  "title": "Verständliche Geburtsvorbereitung: Informationsblatt erhöht mütterliche Zufriedenheit",
+  "sum": "Quasi-experimentelle Studie mit 133 Frauen (49 mit Informationsblatt, 84 ohne) in Portugal zur Messung der Auswirkung eines pränatalen Informationsmaterials auf Geburtserlebnis, Zufriedenheit und wahrgenommene Sicherheit.",
+  "result": "Frauen mit Informationsblatt berichteten höhere Gesamtzufriedenheit (p=0,037), besonders in wahrgenommener Handlungskompetenz (p=0,001) und gefühlter Sicherheit (p=0,005). Im multivariablen Modell: Blattempfang assoziiert mit höherer Zufriedenheit; längere Hospitalisierung, Episiotomie und Kaiserschnitt assoziiert mit niedrigerer Zufriedenheit.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43197932",
+  "journal": "Rev Esc Enferm USP",
+  "year": "2026",
+  "author": "Medina LAC et al.",
+  "pubdate": "14.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1590/1980-220X-REEUSP-2026-0157en",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien, aber Erkenntnisse zu Geschlechtsdifferenzen und funktionaler Lesekompetenz sind universell; individualisierte Schulungsstrategien empfohlen.",
+  "title": "Lesekompetenz schützt Blutzuckerkontrolle: Unterschiede zwischen Frauen und Männern mit Diabetes",
+  "sum": "Querschnittstudie mit 141 Erwachsenen mit Typ-2-Diabetes in Brasilien (Südosten) zur Analyse der Assoziation funktionaler Health Literacy mit Blutzuckerkontrolle, stratifiziert nach Geschlecht.",
+  "result": "63,1 % hatten unzureichende Blutzuckerkontrolle (HbA1c>7 %). Im Gesamtmodell: höhere Lesekompetenz war Schutzfaktor (OR=0,97; p=0,016; 95%CI 0,94–0,99). Bei Frauen: Ernährungsberatung schützend (OR=0,14; p=0,033); höhere Rechenkompetenz assoziiert mit schlechterer Kontrolle (OR=1,11; p=0,017). Unterschiede nach Geschlecht und sozioökonomischem Status.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43197877",
+  "journal": "Chron Respir Dis",
+  "year": "2026",
+  "author": "Salman Al-Timimi A et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1177/14799731261516732",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada, vergleichbare Versorgungsstruktur; Prinzip der Kombination persönlicher Kontrolle mit anerkannten Online-Tools auf deutsche Lungenfachpraxen übertragbar.",
+  "title": "Online-Videos stärken Zuversicht bei Inhalatortechnik: qualitative Studie mit COPD- und Asthmapatienten",
+  "sum": "Qualitative Studie mit 20 Patienten (Durchschnittsalter 67 Jahre) zur Exploration von Erfahrungen, Zuversicht und Wissen bezüglich Inhalatortechnik, mit Fokus auf Präferenzvergleich zwischen persönlicher und online-Video-Schulung in Kanada.",
+  "result": "Drei Hauptthemen: (1) Hohe Zuversicht trotz verborgener Unsicherheiten; (2) Online-Ressourcen als Zuversicht-verstärkende Ergänzungen – fast 50 % erkannten nach Ansehen standardisierter Videos einen vorher unbekannten Fehler; (3) Patienten bevorzugten Hybrid-Modell: routinemäßige Kontrolle bei klinischen Besuchen plus von Fachleuten validierte digitale Ressourcen für Selbstmanagement.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43194080",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Baraldi E et al.",
+  "pubdate": "25.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12911-026-03838-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien (Universität Padua, Pisa), Europa; IPDAS-Prinzipien sind sprachunabhängig; digitale Storytelling-Struktur auf deutschsprachige Transplantations-Aufklärung adaptierbar.",
+  "title": "Verständliche Entscheidungshilfe für Nierentransplantation: Narratives Multimedia-Tool nach IPDAS-Standard",
+  "sum": "Entwicklungs- und Prototyp-Teststudie eines web-basierten Multimedia-Decision-Support-Tools ('The New Us') nach International Patient Decision Aids Standards (IPDAS) für Patienten mit chronischer Nierenerkrankung zur Entscheidung zwischen Dialyse und Transplantation; Testung mit Transplantatempfängern und Klinikern sowie geplante Beta-Phase mit Zielgruppe.",
+  "result": "Entwicklung identifizierte Bedarf für klare Kommunikation über Transplantations- vs. Dialyse-Entscheidung, emotionale Unterstützung und Darstellung klinischer und erfahrungsgestützter Aspekte. Finale Tool: fünfteilige digitale Serie über Website und soziale Medien. Prototyptestung zeigte hohe Akzeptanz und Usability bei Empfängern und Klinikern; wahrgenommene Unterstützung für Reflexion und Vorbereitung auf klinischen Dialog.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43181808",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Pel-Littel RE et al.",
+  "pubdate": "23.09.2026",
+  "added": "13.12.2026",
+  "doi": "10.1186/s12911-026-03859-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem; direkt auf deutsches Mehrprofessions-Versorgungsmodell übertragbar.",
+  "title": "Personenzentriertes Shared Decision-Making für ältere Patienten: ein Modell aus Niederlanden mit Konsens",
+  "sum": "Delphi-Studie mit 33 Fachleuten und später 94 Fachleuten zur Entwicklung eines integrierten Modells für personenzentriertes Shared Decision-Making bei älteren Patienten mit multiplen chronischen Erkrankungen in Niederlande; Fokus auf Rollen-, Team- und Patienten/Betreuer-Vorbereitung.",
+  "result": "Das finale Modell erreichte >75 % Zustimmung für alle Kernelement. Wichtige Revisionen: Hinzufügen eines 'Team Talk'-Schritts zur Rollenklärung, Erweiterung von 'Option Talk' auf unabhängig umsetzbare Optionen, Entwicklung von Vorbereitungsinstrumenten für Patienten und Betreuer mit niedriger Health Literacy. Modell hebt Interdisziplinarität, Vorbereitung und Lückendeckung bei Shared Decision-Making hervor.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43181923",
   "journal": "Trials",
   "year": "2026",
