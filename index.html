@@ -2439,68 +2439,58 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Chron Respir Dis", year:"2026", pmid:"43197877",
-    author:"Salman Al-Timimi A et al.", pubdate:"16.12.2026",
-    added:"16.12.2026", doi:"10.1177/14799731261516732",
-    pubtype:["Journal Article"], errata:[],
-    title:"Online-Videos stärken Zuversicht bei Inhalatortechnik: qualitative Studie mit COPD- und Asthmapatienten",
-    sum:"Qualitative Studie mit 20 Patienten (Durchschnittsalter 67 Jahre) zur Exploration von Erfahrungen, Zuversicht und Wissen bezüglich Inhalatortechnik, mit Fokus auf Präferenzvergleich zwischen persönlicher und online-Video-Schulung in Kanada.",
-    result:"Drei Hauptthemen: (1) Hohe Zuversicht trotz verborgener Unsicherheiten; (2) Online-Ressourcen als Zuversicht-verstärkende Ergänzungen – fast 50 % erkannten nach Ansehen standardisierter Videos einen vorher unbekannten Fehler; (3) Patienten bevorzugten Hybrid-Modell: routinemäßige Kontrolle bei klinischen Besuchen plus von Fachleuten validierte digitale Ressourcen für Selbstmanagement.",
-    transfer:"Kanada, vergleichbare Versorgungsstruktur; Prinzip der Kombination persönlicher Kontrolle mit anerkannten Online-Tools auf deutsche Lungenfachpraxen übertragbar."
+    journal:"J Health Popul Nutr", year:"2026", pmid:"43194243",
+    author:"Beressa G et al.", pubdate:"06.12.2026",
+    added:"16.12.2026", doi:"10.1186/s41043-026-01525-1",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Ernährungsschulung erhöht Eisenfolat-Einnahme bei Schwangeren deutlich",
+    sum:"Äthiopische Clustered-RCT mit 447 Schwangeren (Intervention n=224, Kontrolle n=223): Sechs Ernährungsschulungssitzungen vs. Routineversorgung; Outcomes: Eisenfolat-Supplementation (IFAS) und Gestationsalter (GA); Analyse mit generalisierten und strukturellen Gleichungsmodellen.",
+    result:"Ernährungsschulung zeigte direkten Effekt auf IFAS (AOR=1,50, 95% CI [1,05–2,12]) und stärkeren Gesamteffekt (AOR=2,48, 95% CI [1,98–3,16]). Signifikanter Effekt auf Gestationsalter (β=0,12, 95% CI [0,02–0,23]). Indirekte Effekte über hypothetisierte Mediatoren (Ernährungsdiversität, Lebensmittelsicherheit, Wissen) waren nicht signifikant. Strukturelle Schulung verbessert Adhärenz direkt.",
+    transfer:"Äthiopien/Subsahara, Prinzip ist für Schwangerenversorgung in Ländern mit niedrigerem Bildungsstand relevant, begrenzt übertragbar auf Deutschland"
   },
   {
-    journal:"Rev Esc Enferm USP", year:"2026", pmid:"43197932",
-    author:"Medina LAC et al.", pubdate:"14.12.2026",
-    added:"16.12.2026", doi:"10.1590/1980-220X-REEUSP-2026-0157en",
-    pubtype:["Journal Article"], errata:[],
-    title:"Lesekompetenz schützt Blutzuckerkontrolle: Unterschiede zwischen Frauen und Männern mit Diabetes",
-    sum:"Querschnittstudie mit 141 Erwachsenen mit Typ-2-Diabetes in Brasilien (Südosten) zur Analyse der Assoziation funktionaler Health Literacy mit Blutzuckerkontrolle, stratifiziert nach Geschlecht.",
-    result:"63,1 % hatten unzureichende Blutzuckerkontrolle (HbA1c&gt;7 %). Im Gesamtmodell: höhere Lesekompetenz war Schutzfaktor (OR=0,97; p=0,016; 95%CI 0,94–0,99). Bei Frauen: Ernährungsberatung schützend (OR=0,14; p=0,033); höhere Rechenkompetenz assoziiert mit schlechterer Kontrolle (OR=1,11; p=0,017). Unterschiede nach Geschlecht und sozioökonomischem Status.",
-    transfer:"Brasilien, aber Erkenntnisse zu Geschlechtsdifferenzen und funktionaler Lesekompetenz sind universell; individualisierte Schulungsstrategien empfohlen."
+    journal:"Phys Ther", year:"2026", pmid:"42878725",
+    author:"Marcellis LHM et al.", pubdate:"03.12.2026",
+    added:"15.10.2026", doi:"10.1093/ptj/pzag103",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Pragmatic Clinical Trial"], errata:[],
+    title:"Entscheidungshilfe stärkt Shared Decision-Making in Bewegungstherapie",
+    sum:"Niederländische Clustered-RCT mit 2.114 Patienten (Interventionsgruppe n=1.199, Kontrolle n=915) in Hausarzt-Physiotherapiepraxen: Preference-Elicitation-Tool zur Unterstützung von Shared Decision-Making bei Claudicatio intermittens zusätzlich zu Standard-Bewegungstherapie.",
+    result:"Keine signifikanten Unterschiede bei Gehstrecke (3- und 6-Monate) zwischen Gruppen. Für Lebensqualität minimaler Unterschied zugunsten Kontrolle (MD −0,3 Punkte). Aber: signifikante Effekte für Shared Decision-Making (MD +39,0 Punkte, OPTION-5) und Patientenzentriertheit (MD +2,0 Punkte). Tool verbessert prozessuale Partizipation, nicht aber klinische Outcomes.",
+    transfer:"Niederlande, vergleichbares Versicherungssystem und Physiotherapie-Versorgungsmodell"
   },
   {
-    journal:"J Obstet Gynaecol Res", year:"2026", pmid:"43206660",
-    author:"Rodrigues R et al.", pubdate:"Dez. 2026",
-    added:"17.12.2026", doi:"10.1111/jog.70642",
-    pubtype:["Journal Article"], errata:[],
-    title:"Verständliche Geburtsvorbereitung: Informationsblatt erhöht mütterliche Zufriedenheit",
-    sum:"Quasi-experimentelle Studie mit 133 Frauen (49 mit Informationsblatt, 84 ohne) in Portugal zur Messung der Auswirkung eines pränatalen Informationsmaterials auf Geburtserlebnis, Zufriedenheit und wahrgenommene Sicherheit.",
-    result:"Frauen mit Informationsblatt berichteten höhere Gesamtzufriedenheit (p=0,037), besonders in wahrgenommener Handlungskompetenz (p=0,001) und gefühlter Sicherheit (p=0,005). Im multivariablen Modell: Blattempfang assoziiert mit höherer Zufriedenheit; längere Hospitalisierung, Episiotomie und Kaiserschnitt assoziiert mit niedrigerer Zufriedenheit.",
-    transfer:"Portugal, europäisches System; verständliche schriftliche Materialien sind sprachgebunden, aber Gestaltungsprinzipien auf deutschsprachige Geburtsvorbereitungsmaterialien übertragbar."
+    journal:"Front Public Health", year:"2026", pmid:"43195906",
+    author:"Raulinajtys-Grzybek M et al.", pubdate:"01.12.2026",
+    added:"16.12.2026", doi:"10.3389/fpubh.2026.2019425",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Verständliche Schulung verbessert Herzgesundheitswissen bei Flüchtlingen",
+    sum:"Multinationale Studie in Polen, Portugal, Spanien und Italien: Zwei-Stunden-Workshop in Plain Language zu Herz-Kreislauf-Erkrankungen für vulnerable Gruppen, einschließlich ukrainischer Flüchtlinge; Messungen mit HLS-EU-Q16 und 30-Item-Wissenstest vor und unmittelbar nach dem Workshop.",
+    result:"Studie ist noch in Laufphase (Datenerfassung im Gange); Protokoll bestätigt Machbarkeit und Nutzen niedrigschwelliger, gemeinschaftsbasierter Bildungsangebote für Gruppen mit begrenzter Health Literacy, verzichtet aber auf Langzeitmessungen und Verhaltensänderungen.",
+    transfer:"Polen, Portugal, Spanien, Italien: europäische öffentliche Gesundheitssysteme, direkt übertragbar auf Deutschland"
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43206832",
-    author:"Stifjell K et al.", pubdate:"29.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12889-026-29640-y",
+    journal:"BMC Pregnancy Childbirth", year:"2026", pmid:"43206790",
+    author:"Türe E et al.", pubdate:"04.11.2026",
+    added:"17.12.2026", doi:"10.1186/s12884-026-10183-4",
     pubtype:["Journal Article"], errata:[],
-    title:"Bewertung von Gesundheitsinformation ist schwerer als das Finden: Daten zu Health Literacy von jungen Erwachsenen",
-    sum:"Querschnittstudie mit 538 jungen Erwachsenen (Durchschnittsalter 27 Jahre) in Norwegen zur Messung von Health Literacy mittels HLS-Q12-NO und Analyse von Unterschieden beim Verstehen und Bewerten von Gesundheitsinformation nach Geschlecht, Bildung und sozioökonomischem Status.",
-    result:"21 % zeigten niedrige Health Literacy (Level 1-2). Das Bewerten von Gesundheitsinformation war konsistent schwieriger als das Finden (p&lt;0,001). Besonders schwierig war die Beurteilung von Behandlungsoptionen (35,6 % Schwierigkeitsrate). Wahrgenommene Schwierigkeit korrelierte stark mit Health Literacy Level (ε²=0,315–0,464). Signifikante Unterschiede fanden sich nach Geschlecht, Bildung und finanzieller Situation (alle p≤0,012).",
-    transfer:"Skandinavien, vergleichbares Versicherungssystem; kritische Bewertungsfähigkeiten sind zentrale Zielgruppe für Interventionen."
+    title:"E-Health-Kompetenz unterstützt Schwangerschaftswissen besser als bloßes Online-Suchen",
+    sum:"Türkische Querschnittsstudie mit 412 Schwangeren: Assoziationen zwischen E-Health Literacy Scale, Online-Informationssuche und Turkish Maternal Health Literacy Inventory in Pregnancy (MHELIP-TR).",
+    result:"E-Health-Literacy signifikant assoziiert mit Mutter-Gesundheitswissen (B=0,934, 95% CI [0,637–1,230], p&lt;0,001), Informationsbewertung (B=0,272, 95% CI [0,187–0,358], p&lt;0,001), Entscheidungsfindung (B=0,701, 95% CI [0,487–0,915], p&lt;0,001) und Gesamt-Maternal Health Literacy (B=2,119, 95% CI [1,490–2,747], p&lt;0,001). Online-Informationssuchen allein zeigten nur begrenzte unabhängige Assoziationen (nur mit Informationsbewertung signifikant, B=1,547, p=0,034). Digitale Fähigkeiten, nicht nur Zugang, sind entscheidend.",
+    transfer:"Türkei, vergleichbar mit deutschsprachigen Schwangerenberatungsstrukturen"
   },
   {
-    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43194080",
-    author:"Baraldi E et al.", pubdate:"25.09.2026",
-    added:"15.12.2026", doi:"10.1186/s12911-026-03838-x",
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43206923",
+    author:"Gülşen M et al.", pubdate:"29.09.2026",
+    added:"17.12.2026", doi:"10.1186/s12913-026-15716-3",
     pubtype:["Journal Article"], errata:[],
-    title:"Verständliche Entscheidungshilfe für Nierentransplantation: Narratives Multimedia-Tool nach IPDAS-Standard",
-    sum:"Entwicklungs- und Prototyp-Teststudie eines web-basierten Multimedia-Decision-Support-Tools ('The New Us') nach International Patient Decision Aids Standards (IPDAS) für Patienten mit chronischer Nierenerkrankung zur Entscheidung zwischen Dialyse und Transplantation; Testung mit Transplantatempfängern und Klinikern sowie geplante Beta-Phase mit Zielgruppe.",
-    result:"Entwicklung identifizierte Bedarf für klare Kommunikation über Transplantations- vs. Dialyse-Entscheidung, emotionale Unterstützung und Darstellung klinischer und erfahrungsgestützter Aspekte. Finale Tool: fünfteilige digitale Serie über Website und soziale Medien. Prototyptestung zeigte hohe Akzeptanz und Usability bei Empfängern und Klinikern; wahrgenommene Unterstützung für Reflexion und Vorbereitung auf klinischen Dialog.",
-    transfer:"Italien (Universität Padua, Pisa), Europa; IPDAS-Prinzipien sind sprachunabhängig; digitale Storytelling-Struktur auf deutschsprachige Transplantations-Aufklärung adaptierbar."
-  },
-  {
-    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43181808",
-    author:"Pel-Littel RE et al.", pubdate:"23.09.2026",
-    added:"13.12.2026", doi:"10.1186/s12911-026-03859-6",
-    pubtype:["Journal Article"], errata:[],
-    title:"Personenzentriertes Shared Decision-Making für ältere Patienten: ein Modell aus Niederlanden mit Konsens",
-    sum:"Delphi-Studie mit 33 Fachleuten und später 94 Fachleuten zur Entwicklung eines integrierten Modells für personenzentriertes Shared Decision-Making bei älteren Patienten mit multiplen chronischen Erkrankungen in Niederlande; Fokus auf Rollen-, Team- und Patienten/Betreuer-Vorbereitung.",
-    result:"Das finale Modell erreichte &gt;75 % Zustimmung für alle Kernelement. Wichtige Revisionen: Hinzufügen eines 'Team Talk'-Schritts zur Rollenklärung, Erweiterung von 'Option Talk' auf unabhängig umsetzbare Optionen, Entwicklung von Vorbereitungsinstrumenten für Patienten und Betreuer mit niedriger Health Literacy. Modell hebt Interdisziplinarität, Vorbereitung und Lückendeckung bei Shared Decision-Making hervor.",
-    transfer:"Niederlande, vergleichbares Versicherungssystem; direkt auf deutsches Mehrprofessions-Versorgungsmodell übertragbar."
+    title:"Health Literacy puffert Angst vor Augenoperation ab",
+    sum:"Türkische Querschnittsstudie mit 225 Patienten vor Kataraktoperation: Untersuchung, ob Health Literacy die Beziehung zwischen Operationsangst und Gesundheitswahrnehmung moderiert; Messungen mit Surgical Fear Scale, Health Perception Scale und Health Literacy Scale.",
+    result:"Health Literacy moderierte signifikant die Beziehung zwischen Gesundheitswahrnehmung und Operationsangst (p &lt; 0,05). Bei Patienten mit niedriger Health Literacy führte niedrige Gesundheitswahrnehmung zu höherer Operationsangst; bei hoher Health Literacy zeigte sich dieser Zusammenhang nicht. Befund suggeriert, dass bessere Gesundheitskompetenz die angststeigernde Wirkung negativer Gesundheitswahrnehmung abschwächt.",
+    transfer:"Türkisches Gesundheitssystem, Prinzipien sind auf vergleichbare europäische Strukturen übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2525,7 +2515,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "19.12.2026";
+const NEWS_STAND = "20.12.2026";
 const NEWS = [
   {titel:"Gemeinschaftsmarke „Die Gesundheitsinstitute“: BMG bündelt Kommunikation", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/gemeinschaftsmarke-die-gesundheitsinstitute-bmg-buendelt-kommunikation/"},
   {titel:"Gefährliche Fehlinformationen: Auf TikTok werden psychische Erkrankungen oft falsch dargestellt", datum:"2026-04-07", url:"https://www.monitor-versorgungsforschung.de/news/gefaehrliche-fehlinformationen-auf-tiktok-werden-psychische-erkrankungen-oft-falsch-dargestellt/"},

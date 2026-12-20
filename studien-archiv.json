@@ -1,5 +1,99 @@
 [
  {
+  "pmid": "43206923",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Gülşen M et al.",
+  "pubdate": "29.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12913-026-15716-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkisches Gesundheitssystem, Prinzipien sind auf vergleichbare europäische Strukturen übertragbar",
+  "title": "Health Literacy puffert Angst vor Augenoperation ab",
+  "sum": "Türkische Querschnittsstudie mit 225 Patienten vor Kataraktoperation: Untersuchung, ob Health Literacy die Beziehung zwischen Operationsangst und Gesundheitswahrnehmung moderiert; Messungen mit Surgical Fear Scale, Health Perception Scale und Health Literacy Scale.",
+  "result": "Health Literacy moderierte signifikant die Beziehung zwischen Gesundheitswahrnehmung und Operationsangst (p < 0,05). Bei Patienten mit niedriger Health Literacy führte niedrige Gesundheitswahrnehmung zu höherer Operationsangst; bei hoher Health Literacy zeigte sich dieser Zusammenhang nicht. Befund suggeriert, dass bessere Gesundheitskompetenz die angststeigernde Wirkung negativer Gesundheitswahrnehmung abschwächt.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206790",
+  "journal": "BMC Pregnancy Childbirth",
+  "year": "2026",
+  "author": "Türe E et al.",
+  "pubdate": "04.11.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12884-026-10183-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, vergleichbar mit deutschsprachigen Schwangerenberatungsstrukturen",
+  "title": "E-Health-Kompetenz unterstützt Schwangerschaftswissen besser als bloßes Online-Suchen",
+  "sum": "Türkische Querschnittsstudie mit 412 Schwangeren: Assoziationen zwischen E-Health Literacy Scale, Online-Informationssuche und Turkish Maternal Health Literacy Inventory in Pregnancy (MHELIP-TR).",
+  "result": "E-Health-Literacy signifikant assoziiert mit Mutter-Gesundheitswissen (B=0,934, 95% CI [0,637–1,230], p<0,001), Informationsbewertung (B=0,272, 95% CI [0,187–0,358], p<0,001), Entscheidungsfindung (B=0,701, 95% CI [0,487–0,915], p<0,001) und Gesamt-Maternal Health Literacy (B=2,119, 95% CI [1,490–2,747], p<0,001). Online-Informationssuchen allein zeigten nur begrenzte unabhängige Assoziationen (nur mit Informationsbewertung signifikant, B=1,547, p=0,034). Digitale Fähigkeiten, nicht nur Zugang, sind entscheidend.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43195906",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Raulinajtys-Grzybek M et al.",
+  "pubdate": "01.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.3389/fpubh.2026.2019425",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Polen, Portugal, Spanien, Italien: europäische öffentliche Gesundheitssysteme, direkt übertragbar auf Deutschland",
+  "title": "Verständliche Schulung verbessert Herzgesundheitswissen bei Flüchtlingen",
+  "sum": "Multinationale Studie in Polen, Portugal, Spanien und Italien: Zwei-Stunden-Workshop in Plain Language zu Herz-Kreislauf-Erkrankungen für vulnerable Gruppen, einschließlich ukrainischer Flüchtlinge; Messungen mit HLS-EU-Q16 und 30-Item-Wissenstest vor und unmittelbar nach dem Workshop.",
+  "result": "Studie ist noch in Laufphase (Datenerfassung im Gange); Protokoll bestätigt Machbarkeit und Nutzen niedrigschwelliger, gemeinschaftsbasierter Bildungsangebote für Gruppen mit begrenzter Health Literacy, verzichtet aber auf Langzeitmessungen und Verhaltensänderungen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43194243",
+  "journal": "J Health Popul Nutr",
+  "year": "2026",
+  "author": "Beressa G et al.",
+  "pubdate": "06.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s41043-026-01525-1",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Äthiopien/Subsahara, Prinzip ist für Schwangerenversorgung in Ländern mit niedrigerem Bildungsstand relevant, begrenzt übertragbar auf Deutschland",
+  "title": "Ernährungsschulung erhöht Eisenfolat-Einnahme bei Schwangeren deutlich",
+  "sum": "Äthiopische Clustered-RCT mit 447 Schwangeren (Intervention n=224, Kontrolle n=223): Sechs Ernährungsschulungssitzungen vs. Routineversorgung; Outcomes: Eisenfolat-Supplementation (IFAS) und Gestationsalter (GA); Analyse mit generalisierten und strukturellen Gleichungsmodellen.",
+  "result": "Ernährungsschulung zeigte direkten Effekt auf IFAS (AOR=1,50, 95% CI [1,05–2,12]) und stärkeren Gesamteffekt (AOR=2,48, 95% CI [1,98–3,16]). Signifikanter Effekt auf Gestationsalter (β=0,12, 95% CI [0,02–0,23]). Indirekte Effekte über hypothetisierte Mediatoren (Ernährungsdiversität, Lebensmittelsicherheit, Wissen) waren nicht signifikant. Strukturelle Schulung verbessert Adhärenz direkt.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "42878725",
+  "journal": "Phys Ther",
+  "year": "2026",
+  "author": "Marcellis LHM et al.",
+  "pubdate": "03.12.2026",
+  "added": "15.10.2026",
+  "doi": "10.1093/ptj/pzag103",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Pragmatic Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem und Physiotherapie-Versorgungsmodell",
+  "title": "Entscheidungshilfe stärkt Shared Decision-Making in Bewegungstherapie",
+  "sum": "Niederländische Clustered-RCT mit 2.114 Patienten (Interventionsgruppe n=1.199, Kontrolle n=915) in Hausarzt-Physiotherapiepraxen: Preference-Elicitation-Tool zur Unterstützung von Shared Decision-Making bei Claudicatio intermittens zusätzlich zu Standard-Bewegungstherapie.",
+  "result": "Keine signifikanten Unterschiede bei Gehstrecke (3- und 6-Monate) zwischen Gruppen. Für Lebensqualität minimaler Unterschied zugunsten Kontrolle (MD −0,3 Punkte). Aber: signifikante Effekte für Shared Decision-Making (MD +39,0 Punkte, OPTION-5) und Patientenzentriertheit (MD +2,0 Punkte). Tool verbessert prozessuale Partizipation, nicht aber klinische Outcomes.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43206832",
   "journal": "BMC Public Health",
   "year": "2026",
