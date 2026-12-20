@@ -74,6 +74,24 @@
   "aufgenommen": "2026-12-20"
  },
  {
+  "pmid": "43118658",
+  "journal": "Vaccine",
+  "year": "2027",
+  "author": "Arnim S et al.",
+  "pubdate": "25.01.2027",
+  "added": "01.12.2026",
+  "doi": "10.1016/j.vaccine.2026.129411",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Stichprobe, Versicherungssystem und Impfauftrag nicht übertragbar auf andere Länder",
+  "title": "Impfwissen und Impfbereitschaft in Deutschland: Wissen fördert die Impfabsicht stärker als allgemeine Gesundheitskompetenz",
+  "sum": "Querschnittsbefragung von 402 Erwachsenen in Deutschland zur Assoziation zwischen Impfkompetenz, Impfwissen und Impfbereitschaft.",
+  "result": "Höheres Impfwissen war robust mit höherer Impfabsicht assoziiert (adjustierte OR 1,42 pro Quizpunkt, 95%-KI 1,30–1,55) und mit höherer Wahrscheinlichkeit für vollständige Impfungen (OR 1,48, 1,25–1,75), während die Assoziation zwischen Impfkompetenz und Impfabsicht schwach ausfiel (ρ ≤ 0,07). Jüngere Teilnehmende und Nicht-Muttersprachler hatten niedrigere funktionale Impfkompetenz.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "42878725",
   "journal": "Phys Ther",
   "year": "2026",

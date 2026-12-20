@@ -2439,9 +2439,39 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:22 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43206923",
+    author:"Gülşen M et al.", pubdate:"29.09.2026",
+    added:"17.12.2026", doi:"10.1186/s12913-026-15716-3",
+    pubtype:["Journal Article"], errata:[],
+    title:"Health Literacy puffert Angst vor Augenoperation ab",
+    sum:"Türkische Querschnittsstudie mit 225 Patienten vor Kataraktoperation: Untersuchung, ob Health Literacy die Beziehung zwischen Operationsangst und Gesundheitswahrnehmung moderiert; Messungen mit Surgical Fear Scale, Health Perception Scale und Health Literacy Scale.",
+    result:"Health Literacy moderierte signifikant die Beziehung zwischen Gesundheitswahrnehmung und Operationsangst (p &lt; 0,05). Bei Patienten mit niedriger Health Literacy führte niedrige Gesundheitswahrnehmung zu höherer Operationsangst; bei hoher Health Literacy zeigte sich dieser Zusammenhang nicht. Befund suggeriert, dass bessere Gesundheitskompetenz die angststeigernde Wirkung negativer Gesundheitswahrnehmung abschwächt.",
+    transfer:"Türkisches Gesundheitssystem, Prinzipien sind auf vergleichbare europäische Strukturen übertragbar"
+  },
+  {
+    journal:"BMC Pregnancy Childbirth", year:"2026", pmid:"43206790",
+    author:"Türe E et al.", pubdate:"04.11.2026",
+    added:"17.12.2026", doi:"10.1186/s12884-026-10183-4",
+    pubtype:["Journal Article"], errata:[],
+    title:"E-Health-Kompetenz unterstützt Schwangerschaftswissen besser als bloßes Online-Suchen",
+    sum:"Türkische Querschnittsstudie mit 412 Schwangeren: Assoziationen zwischen E-Health Literacy Scale, Online-Informationssuche und Turkish Maternal Health Literacy Inventory in Pregnancy (MHELIP-TR).",
+    result:"E-Health-Literacy signifikant assoziiert mit Mutter-Gesundheitswissen (B=0,934, 95% CI [0,637–1,230], p&lt;0,001), Informationsbewertung (B=0,272, 95% CI [0,187–0,358], p&lt;0,001), Entscheidungsfindung (B=0,701, 95% CI [0,487–0,915], p&lt;0,001) und Gesamt-Maternal Health Literacy (B=2,119, 95% CI [1,490–2,747], p&lt;0,001). Online-Informationssuchen allein zeigten nur begrenzte unabhängige Assoziationen (nur mit Informationsbewertung signifikant, B=1,547, p=0,034). Digitale Fähigkeiten, nicht nur Zugang, sind entscheidend.",
+    transfer:"Türkei, vergleichbar mit deutschsprachigen Schwangerenberatungsstrukturen"
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43195906",
+    author:"Raulinajtys-Grzybek M et al.", pubdate:"01.12.2026",
+    added:"16.12.2026", doi:"10.3389/fpubh.2026.2019425",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Verständliche Schulung verbessert Herzgesundheitswissen bei Flüchtlingen",
+    sum:"Multinationale Studie in Polen, Portugal, Spanien und Italien: Zwei-Stunden-Workshop in Plain Language zu Herz-Kreislauf-Erkrankungen für vulnerable Gruppen, einschließlich ukrainischer Flüchtlinge; Messungen mit HLS-EU-Q16 und 30-Item-Wissenstest vor und unmittelbar nach dem Workshop.",
+    result:"Studie ist noch in Laufphase (Datenerfassung im Gange); Protokoll bestätigt Machbarkeit und Nutzen niedrigschwelliger, gemeinschaftsbasierter Bildungsangebote für Gruppen mit begrenzter Health Literacy, verzichtet aber auf Langzeitmessungen und Verhaltensänderungen.",
+    transfer:"Polen, Portugal, Spanien, Italien: europäische öffentliche Gesundheitssysteme, direkt übertragbar auf Deutschland"
+  },
   {
     journal:"J Health Popul Nutr", year:"2026", pmid:"43194243",
     author:"Beressa G et al.", pubdate:"06.12.2026",
@@ -2463,34 +2493,14 @@ const STUDIES = [
     transfer:"Niederlande, vergleichbares Versicherungssystem und Physiotherapie-Versorgungsmodell"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43195906",
-    author:"Raulinajtys-Grzybek M et al.", pubdate:"01.12.2026",
-    added:"16.12.2026", doi:"10.3389/fpubh.2026.2019425",
-    pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Verständliche Schulung verbessert Herzgesundheitswissen bei Flüchtlingen",
-    sum:"Multinationale Studie in Polen, Portugal, Spanien und Italien: Zwei-Stunden-Workshop in Plain Language zu Herz-Kreislauf-Erkrankungen für vulnerable Gruppen, einschließlich ukrainischer Flüchtlinge; Messungen mit HLS-EU-Q16 und 30-Item-Wissenstest vor und unmittelbar nach dem Workshop.",
-    result:"Studie ist noch in Laufphase (Datenerfassung im Gange); Protokoll bestätigt Machbarkeit und Nutzen niedrigschwelliger, gemeinschaftsbasierter Bildungsangebote für Gruppen mit begrenzter Health Literacy, verzichtet aber auf Langzeitmessungen und Verhaltensänderungen.",
-    transfer:"Polen, Portugal, Spanien, Italien: europäische öffentliche Gesundheitssysteme, direkt übertragbar auf Deutschland"
-  },
-  {
-    journal:"BMC Pregnancy Childbirth", year:"2026", pmid:"43206790",
-    author:"Türe E et al.", pubdate:"04.11.2026",
-    added:"17.12.2026", doi:"10.1186/s12884-026-10183-4",
+    journal:"Vaccine", year:"2027", pmid:"43118658",
+    author:"Arnim S et al.", pubdate:"25.01.2027",
+    added:"01.12.2026", doi:"10.1016/j.vaccine.2026.129411",
     pubtype:["Journal Article"], errata:[],
-    title:"E-Health-Kompetenz unterstützt Schwangerschaftswissen besser als bloßes Online-Suchen",
-    sum:"Türkische Querschnittsstudie mit 412 Schwangeren: Assoziationen zwischen E-Health Literacy Scale, Online-Informationssuche und Turkish Maternal Health Literacy Inventory in Pregnancy (MHELIP-TR).",
-    result:"E-Health-Literacy signifikant assoziiert mit Mutter-Gesundheitswissen (B=0,934, 95% CI [0,637–1,230], p&lt;0,001), Informationsbewertung (B=0,272, 95% CI [0,187–0,358], p&lt;0,001), Entscheidungsfindung (B=0,701, 95% CI [0,487–0,915], p&lt;0,001) und Gesamt-Maternal Health Literacy (B=2,119, 95% CI [1,490–2,747], p&lt;0,001). Online-Informationssuchen allein zeigten nur begrenzte unabhängige Assoziationen (nur mit Informationsbewertung signifikant, B=1,547, p=0,034). Digitale Fähigkeiten, nicht nur Zugang, sind entscheidend.",
-    transfer:"Türkei, vergleichbar mit deutschsprachigen Schwangerenberatungsstrukturen"
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43206923",
-    author:"Gülşen M et al.", pubdate:"29.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12913-026-15716-3",
-    pubtype:["Journal Article"], errata:[],
-    title:"Health Literacy puffert Angst vor Augenoperation ab",
-    sum:"Türkische Querschnittsstudie mit 225 Patienten vor Kataraktoperation: Untersuchung, ob Health Literacy die Beziehung zwischen Operationsangst und Gesundheitswahrnehmung moderiert; Messungen mit Surgical Fear Scale, Health Perception Scale und Health Literacy Scale.",
-    result:"Health Literacy moderierte signifikant die Beziehung zwischen Gesundheitswahrnehmung und Operationsangst (p &lt; 0,05). Bei Patienten mit niedriger Health Literacy führte niedrige Gesundheitswahrnehmung zu höherer Operationsangst; bei hoher Health Literacy zeigte sich dieser Zusammenhang nicht. Befund suggeriert, dass bessere Gesundheitskompetenz die angststeigernde Wirkung negativer Gesundheitswahrnehmung abschwächt.",
-    transfer:"Türkisches Gesundheitssystem, Prinzipien sind auf vergleichbare europäische Strukturen übertragbar"
+    title:"Impfwissen und Impfbereitschaft in Deutschland: Wissen fördert die Impfabsicht stärker als allgemeine Gesundheitskompetenz",
+    sum:"Querschnittsbefragung von 402 Erwachsenen in Deutschland zur Assoziation zwischen Impfkompetenz, Impfwissen und Impfbereitschaft.",
+    result:"Höheres Impfwissen war robust mit höherer Impfabsicht assoziiert (adjustierte OR 1,42 pro Quizpunkt, 95%-KI 1,30–1,55) und mit höherer Wahrscheinlichkeit für vollständige Impfungen (OR 1,48, 1,25–1,75), während die Assoziation zwischen Impfkompetenz und Impfabsicht schwach ausfiel (ρ ≤ 0,07). Jüngere Teilnehmende und Nicht-Muttersprachler hatten niedrigere funktionale Impfkompetenz.",
+    transfer:"Deutsche Stichprobe, Versicherungssystem und Impfauftrag nicht übertragbar auf andere Länder"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2505,7 +2515,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "19.12.2026";
+const ZUL_STAND = "20.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
