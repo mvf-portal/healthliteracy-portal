@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43194705",
+  "journal": "J Hum Nutr Diet",
+  "year": "2026",
+  "author": "Sualeheen A et al.",
+  "pubdate": "Dez. 2026",
+  "added": "16.12.2026",
+  "doi": "10.1111/jhn.70393",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, vergleichbares Versicherungssystem; zeigt Versorgungslücke bei Krankheitsaufklärung.",
+  "title": "Mangelnde Krankheitskenntnis behindert Lebensstiländerungen bei Lebererkrankung",
+  "sum": "Onlinebefragung von 93 Personen mit ärztlich diagnostizierter Fettleber in Australien zu Krankheitswissen, Gesundheitskompetenz und deren Zusammenhang mit Lebensstiländerungen.",
+  "result": "50% der Befragten überschätzten Alkohol als Risikofaktor und waren sich der Herz-Kreislauf-Folgen nicht bewusst; 58% zeigten unzureichende Gesundheitskompetenz. Höheres Krankheitswissen korrelierte mit niedrigerem BMI und besserer Ernährungsqualität. Jede zusätzliche halbe Stunde tägliche Bewegung war mit 54% höheren Chancen für hohe Gesundheitskompetenz assoziiert (OR 1,54; 95% CI 1,14–2,07). Die Gruppe mit niedriger Krankheitskenntnis/niedriger Kompetenz war 65 Minuten täglich weniger aktiv.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43194020",
+  "journal": "BMC Urol",
+  "year": "2026",
+  "author": "Zhe J et al.",
+  "pubdate": "24.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12894-026-02372-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Befund zu Qualitätslücken in sozialen Medien übertragbar auf deutschsprachige Plattformen.",
+  "title": "Videoqualität in sozialen Netzwerken schlecht: Lücken bei Prävention und Diagnose",
+  "sum": "Inhaltsanalyse von 180 Kurzvideos zu Stressinkontinenz nach Geburt auf TikTok (n=91) und Bilibili (n=89), bewertet nach Informationsqualität, klinischer Genauigkeit, Transparenz und Videoformat-Merkmalen.",
+  "result": "Gesamtqualität niedrig (Median Global Quality Score 2,00; mDISCERN 2,00; JAMA 2,00; Video Information Quality Index 10,00). Schwerwiegende Lückenhaftigkeit: Diagnose in 76,7% nicht behandelt, Prävention in 77,8% nicht angesprochen. TikTok hatte höhere Engagement-Zahlen (p=0,002), Bilibili längere Videos und höhere VIQI-Scores (p<0,05). Spezialistinnen erzielte beste Qualität (p<0,05), aber hohe Beliebtheit korrelierte nicht mit wissenschaftlicher Genauigkeit (r=-0,18 bis +0,12).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43194003",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Fu X et al.",
+  "pubdate": "14.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12889-026-30680-7",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "China; zeigt Heterogenität in Kompetenz-Determinanten je nach Vertrauensverhältnis zur Versorgung.",
+  "title": "Zufriedenheit mit Versorgung beeinflusst Faktoren der Gesundheitskompetenz",
+  "sum": "Querschnittsstudie mit 1.259 Bewohnern in China zu Prädiktoren der Gesundheitskompetenz in der Traditionellen Chinesischen Medizin, unterteilt nach Zufriedenheit mit Gesundheitsdiensten, getestet mit vier statistischen Modellen.",
+  "result": "Gesundheitskompetenz lag bei 57,9%. Die Faktoren für Kompetenz unterschieden sich zwischen Gruppen hoher (n=728) und niedriger Zufriedenheit (n=531): In der Gruppe hoher Zufriedenheit waren Einkommen und technische Zufriedenheit die robustesten Prädiktoren; in der Gruppe niedriger Zufriedenheit Behandlungsergebnisse und Selbsteinschätzung der Gesundheit. Stratifizierte Modelle übertrafen ein globales Modell (AUC-Zunahme +0,040 bis +0,061; alle q<0,05). Allerdings erkannten die besten Modelle nur 58–59% der Personen mit niedriger Kompetenz korrekt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43189460",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Li K et al.",
+  "pubdate": "30.11.2026",
+  "added": "15.12.2026",
+  "doi": "10.3389/fpubh.2026.2024359",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; zeigt für ältere Menschen relevante psychologische Barriere, die in allen Kulturen wirkt.",
+  "title": "Technik-Angst schwächt den Effekt von Digital-Kompetenz auf Gesundheitsverhalten",
+  "sum": "Querschnittsstudie mit 850 älteren Erwachsenen in China zur Assoziation zwischen digitaler Gesundheitskompetenz, Technophobia und gesundheitsförderlichen Verhaltensweisen, getestet mit Mediationsmodellen.",
+  "result": "Digitale Gesundheitskompetenz korrelierte positiv mit gesundheitsförderlichen Verhaltensweisen (r=0,695; p<0,001) und negativ mit Technophobia (r=-0,600; p<0,001). Technophobia mediierte partiell die Beziehung: der indirekte Effekt betrug 0,120 (95% CI 0,09–0,15) und machte 27,1% des Gesamteffekts aus. Jede Steigerung der digitalen Kompetenz führte zu weniger Angst und mehr Gesundheitsverhalten, aber die Angst kompensierte 27% dieses Effekts.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "42988691",
+  "journal": "Endocrinol Diabetes Nutr (Engl Ed)",
+  "year": "2026",
+  "author": "Yoldi-Vergara C et al.",
+  "pubdate": "05.11.2026",
+  "added": "05.11.2026",
+  "doi": "10.1016/j.endien.2026.501851",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Spanische Versorgungsdaten mit vergleichbarem öffentlichem Gesundheitssystem; identifiziert strukturelle Ausstattungslücken in Praxen.",
+  "title": "Diabetes-Schulung in Spanien: Unterschiede zwischen Klinik und Praxis",
+  "sum": "Vergleichende Querschnittstudie mit 1.060 Pflegefachpersonen aus 253 Krankenhäusern und 963 Hausarztpraxen in Spanien, die Häufigkeit und Qualität von Diabetes-Schulungsprogrammen dokumentierte.",
+  "result": "Fachkräfte in Kliniken absolvierten mehr Diabetes-Schulungen als in Praxen (signifikant, p<0,001), boten mehr strukturierte Schulungsprogramme an, mehr Gruppen- und Telehealth-Interventionen (p<0,001) und entwickelten mehr erweiterte Praktiker-Rollen (p<0,001). Technologiegestützte Interventionen waren in Kliniken deutlich häufiger (65,69% vs. 18,10%, p<0,001). In der Hälfte der untersuchten Settings wurden strukturierte Programm-Kriterien nicht erfüllt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "42935465",
+  "journal": "Diabet Med",
+  "year": "2026",
+  "author": "Frazer-Morris C et al.",
+  "pubdate": "27.10.2026",
+  "added": "27.10.2026",
+  "doi": "10.1111/dme.70497",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien; Kreativmethoden sprachunabhängig übertragbar, gelten für alle Versorgungskulturen.",
+  "title": "Künstlerische Formate erschließen komplexe Forschung für Patienten und Öffentlichkeit",
+  "sum": "Qualitative Fallbeschreibung zweier kreativer Öffentlichkeitsprojekte (Malbuch, Glaskunstwerk) zur Vermittlung komplexer Grundlagenforschung zu Typ-1-Diabetes, entwickelt unter Beteiligung von betroffenen Personen und deren Perspektiven.",
+  "result": "Künstlerische Ansätze machten Grundlagenwissenschaft zugänglicher und schufen Dialograum zwischen Forschenden und von Typ-1-Diabetes betroffenen Personen. Die Einbindung von Patienten und Öffentlichkeit (Patient and Public Involvement) half, Barrieren zu komplexen wissenschaftlichen Konzepten für unterschiedliche Altersgruppen und Erfahrungshintergründe abzubauen.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43206923",
   "journal": "BMC Health Serv Res",
   "year": "2026",
