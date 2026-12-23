@@ -2444,83 +2444,93 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "22. Dez. 2026, 05:23 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Trials", year:"2026", pmid:"43212607",
-    author:"Dugas-Breit S et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1186/s13063-026-10095-w",
-    pubtype:["Journal Article", "Clinical Trial Protocol"], errata:[],
-    title:"Shared Decision-Making senkt Konflikte bei Melanom-Therapie",
-    sum:"Multizentrisches Cluster-Randomisiertes Implementierungs-Trial an sechs deutschen Universitätskliniken mit 294 Melanom-Patienten zur Prüfung einer Intervention aus webbasierter Entscheidungshilfe, Patienten-Aktivierungsflyer und Arzt-Training auf Decisional Conflict Scale, Partizipation und Therapienutzung.",
-    result:"Primärer Endpunkt ist Decisional Conflict gemessen mittels Decisional Conflict Scale nach Beratung; sekundäre Endpunkte umfassen Partizipation (SDM-Q-9, CollaboRATE), Decisional Regret, Therapienutzung und Lebensqualität in gestuftem Messdesign (T0–T3 über 6 Monate). Das Studienprotokoll definiert erstmals ein kombiniertes SDM-Interventionspaket für adjuvante Melanom-Therapie im deutschen Versorgungskontext.",
-    transfer:"Deutschland: Multizentrisches Netzwerk aus NCT-Standorten, deutsche Ethikkommissionen, GKV-Versicherungssystem"
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43213899",
-    author:"Zhang Q et al.", pubdate:"04.12.2026",
-    added:"19.12.2026", doi:"10.3389/fpubh.2026.2000483",
+    journal:"Patient Educ Couns", year:"2026", pmid:"43159798",
+    author:"Wit T et al.", pubdate:"07.12.2026",
+    added:"09.12.2026", doi:"10.1016/j.pec.2026.110458",
     pubtype:["Journal Article"], errata:[],
-    title:"Verständnis von Gesundheitsinformation durch gelenkte Lernfragen verbessert sich messbar",
-    sum:"Experiment mit 275 Teilnehmern, die entweder nur Faktencheck-Artikel lasen oder zusätzlich KI-generierte Multiple-Choice-Fragen zu 160 Debunking-Artikeln einer chinesischen Regierungsplattform beantworteten; gemessen wurden wahrgenommene Überzeugungskraft, Glaubwürdigkeit und Zuversicht bei interpersonaler Korrektur von Falschinformationen.",
-    result:"Etwa 60 % der Artikel ergaben hochwertige Fragen ohne Item-Writing-Flaws. Im Vergleich zu reinem Lesen stieg die wahrgenommene Überzeugungskraft signifikant und die Zuversicht in die Nutzung der Informationen bei interpersonalen Korrektionen measurably, mediiert durch Überzeugungskraft. Artikellänge und tägliche Lesegewohnheiten modulierten die Ergebnisse.",
-    transfer:"China: Sprachgebundene Intervention, Datengrundlage aus offiziellem Platform-Material, Mechanismus aber sprach- und kulturunabhängig"
+    title:"Krebspatienten wünschen sich Entscheidung zu Drittel – erleben aber Fachperson-Führung",
+    sum:"Siebenländer-Studie (Niederlande, Dänemark, Spanien, Österreich, Schweden, Slowenien, UK) zu Unterschied zwischen bevorzugten und erlebten Entscheidungsrollen sowie Informationsformaten bei 2508 Krebspatienten.",
+    result:"69 % der Patienten berichteten Informieren über Behandlungsoptionen (Spanne 36 % Schweden bis 95 % UK). Präferierte Rollen: 51 % kollaborativ, 26 % aktiv, 24 % passiv. Erlebte Rollen: 46 % passiv, 31 % kollaborativ, 23 % aktiv. Konkordanz zwischen Präferenz und Erlebnis 63 %. Entscheidungshilfe-Tools 33 % präferiert, aber nur 4 % erlebt. Deutsche und britische Patienten präferierten häufiger aktive Rollen.",
+    transfer:"Sieben europäische Länder inkl. Deutschland, Österreich; Systeme mit unterschiedlichen SDM-Kulturen"
   },
   {
-    journal:"Health Expect", year:"2026", pmid:"43216260",
-    author:"Cheng J et al.", pubdate:"Dez. 2026",
-    added:"19.12.2026", doi:"10.1111/hex.71007",
+    journal:"Patient Educ Couns", year:"2026", pmid:"43110967",
+    author:"Van Hooijdonk CMJ et al.", pubdate:"26.11.2026",
+    added:"30.11.2026", doi:"10.1016/j.pec.2026.110422",
     pubtype:["Journal Article"], errata:[],
-    title:"Strukturierte Patientenbeteiligung in Forschung bleibt über zwei Jahre stabil und messbar",
-    sum:"Fallstudie mit Methoden-Mix: Sieben Patientenpartner beantworteten Patient Engagement in Research Scale (PEIRS) nach 1 und 2 Jahren; alle sieben nahmen an semi-strukturierten Interviews teil. Identifiziert wurden 29 operative Strategien zur Umsetzung der acht PEIR-Domänen (Nutzen, Wertschätzung, Team-Umfeld, Unterstützung, Beiträge, Praktikabilität, Verfahrensaspekte).",
-    result:"PEIRS-Scores blieben über beide Jahre hochgradig stabil (Bereich 4,3±0,5 bis 4,8±0,4 auf Skala). Elf Strategien waren Jahr-spezifisch unterschiedlich, was auf dynamische Anpassung an Phasen der Partnerschaft hindeutet. Hohe Zufriedenheit und konsistente Partizipation zeigen Machbarkeit der PEIR-Implementierung in der Praxis.",
-    transfer:"Kanada: Arthritis Research Canada, strukturiertes Engagement-Framework, vergleichbare akademische Partnerschaftsstrukturen"
+    title:"Teach-Back senkt Missverständnisse in der Apotheke um 20 Prozent",
+    sum:"Niederländische Studie zu Häufigkeit, Formulierung und Wirksamkeit der Teach-Back-Methode in Apotheken-Erstberatungen bei Medikamentenabgabe.",
+    result:"Teach-Back wurde in 86 % der 79 Konsultationen eingesetzt, verlängerte die Gespräche nicht (Dauer 1,5 Min.). In 20 % der Fälle (16 von 79) offenbarte Teach-Back teilweise oder vollständig fehlendes Verständnis, das anschließend korrigiert wurde – überwiegend Verständnislücken bei Dosierungsfrequenz und Anwendungsbedingungen. Patienten antworteten zumeist sachlich korrekt, aber unvollständig (dosierung erwähnt, Bedingungen nicht).",
+    transfer:"Niederlande, vergleichbares Versicherungssystem; Sprachwechsel nötig für deutschsprachigen Kontext"
   },
   {
-    journal:"BMC Womens Health", year:"2026", pmid:"43218480",
-    author:"Chepkorir J et al.", pubdate:"01.10.2026",
-    added:"20.12.2026", doi:"10.1186/s12905-026-04860-x",
+    journal:"Patient Educ Couns", year:"2026", pmid:"43166419",
+    author:"Biagi C et al.", pubdate:"25.11.2026",
+    added:"10.12.2026", doi:"10.1016/j.pec.2026.110431",
     pubtype:["Journal Article"], errata:[],
-    title:"Entscheidungsbalance mediiert Effekt von Gesundheitskompetenz auf Mammographie-Nutzung",
-    sum:"Sekundäranalyse von Baseline-Daten aus randomisierter Studie (n=423 koreanisch-amerikanische Frauen ≥40 Jahre, überreif für Screening) mit Structural Equation Modeling zu Pfaden zwischen Brust-Krebs-Screening-Gesundheitskompetenz, psychosozialen Mediatoren und Mammographie-Nutzung.",
-    result:"Von den psychosozialen Faktoren mediierte nur Entscheidungsbalance signifikant die Beziehung zwischen Gesundheitskompetenz und Mammographie-Nutzung (standardisierter indirekter Effekt=0,07; SE=0,02; p&lt;0,01). Selbstwirksamkeit, wahrgenommene Anfälligkeit und Screening-Sorge waren keine signifikanten Mediatoren. Direkter Effekt der Gesundheitskompetenz nicht signifikant.",
-    transfer:"USA: Zielgruppe ist diasporische Bevölkerung mit spezifischer Barrieren-Struktur; Mechanismus (Entscheidungskonflikt) systemunabhängig"
+    title:"Geringe Gesundheitskompetenz reduziert positive Erfahrung mit Partizipation um ein Drittel",
+    sum:"Niederländische Querschnittsstudie zu Assoziationen zwischen Health Literacy und Erlebnissen von personenzentrierter Kommunikation, Shared Decision Making sowie Nutzung digitaler Gesundheitstools bei älteren Menschen mit Chronikerkrankungen.",
+    result:"22 % der 1249 Älteren (≥60 Jahre) mit chronischer Erkrankung wiesen problematische Health Literacy auf. Diese Gruppe berichtete deutlich weniger positive Erfahrungen mit personenzentrierter Kommunikation und SDM sowie mehr Schwierigkeiten mit digitalen Tools. Health Literacy erklärte über Patientenmerkmale hinaus nur modeste zusätzliche Varianz in Kommunikationserlebnissen; als veränderbare Größe bleibt sie aber relevant.",
+    transfer:"Niederlande, vergleichbar deutsches Versicherungssystem; digitale Gesundheitstools systemabhängig"
   },
   {
-    journal:"BMC Med Educ", year:"2026", pmid:"43218470",
-    author:"Johns CN et al.", pubdate:"30.09.2026",
-    added:"20.12.2026", doi:"10.1186/s12909-026-10232-8",
+    journal:"Patient Educ Couns", year:"2026", pmid:"43085185",
+    author:"Sauterey B et al.", pubdate:"24.11.2026",
+    added:"25.11.2026", doi:"10.1016/j.pec.2026.110411",
     pubtype:["Journal Article"], errata:[],
-    title:"Schulung in Gesundheitskommunikation erhöht Kompetenz von Medizinstudierenden dauerhaft",
-    sum:"Siebenstündiges optionales Curriculum in fünf Modulen (Social-Media-Nutzung, Desinformation, Journalistenarbeit, Advocacy, Expert-Kommunikatoren) für Medizinstudierende; Selbstberichte zu Fähigkeiten, Verständnis und Interesse vor, unmittelbar nach und sechs Monate nach den Sitzungen bei 1500 Einschreibungen und 830 Teilnehmern.",
-    result:"97,7 % nutzten Social Media privat, 31,4 % beruflich. Nach jeder Sitzung zeigten Studierende signifikanten Zuwachs in Sicherheit und selbstberichteter Kompetenz; Gewinne blieben in mehreren Bereichen sechs Monate bestehen. Größere Wahrscheinlichkeit, künftig Massenkommunikation beruflich zu nutzen.",
-    transfer:"USA: Medizinische Ausbildungsstruktur unterscheidet sich, aber Lerneffekte zu Health Literacy und Desinformation sind übertragbar"
+    title:"Hybrid-Schulung (präsenz + digital) erhöht Adhärenz bei Brustkrebstherapie auf 92 Prozent",
+    sum:"Französische Machbarkeitsstudie eines hybriden Patienten-Schulungssystems (Gruppen-Workshop zu Beginn der Therapie, personalisierte digitale Nachverfolgung nach 4 und 18 Monaten) bei 441 Frauen mit Brustkrebs unter Hormontherapie.",
+    result:"441 Frauen besuchten Workshop, 404 (91,6 %) registrierten sich zur digitalen Nachverfolgung. Effektive Partizipationsquoten: 80,9 % (T2), 69,3 % (T3). Zufriedenheit sehr hoch: 99 % (T2), 98 % (T3). Wahrgenommene Vorteile: 78 % (T2), 60 % (T3) bei Nebenwirkungsmanagement; 64 % (T3) wussten, welche Fachperson zu kontaktieren; 94 % (T2), 73 % (T3) adoptierten gesundheitsfördernde Verhaltensweisen. Therapie-Abbruchquote nach 18 Monaten 8 %. Feasible und angenommen.",
+    transfer:"Frankreich, südeuropäisches Gesundheitssystem; Hybrid-Format u. Digitalisierung lokal anpassbar"
   },
   {
-    journal:"BMC Cardiovasc Disord", year:"2026", pmid:"43218316",
-    author:"Wang M et al.", pubdate:"28.09.2026",
-    added:"20.12.2026", doi:"10.1186/s12872-026-06709-5",
-    pubtype:["Journal Article", "Comparative Study"], errata:[],
-    title:"Video-Qualität zu Bauchaorten-Aneurysmen ist plattformabhängig und teilweise unvollständig",
-    sum:"Inhaltsanalyse von 300 Videos (je 100 pro Plattform) zu Bauchaorten-Aneurysmen auf TikTok, Bilibili und YouTube (November 2024); Bewertung der Inhaltsabdeckung (Definition, Ätiologie, Symptome, Diagnose, Behandlung, Prävention) mit Global Quality Score, modifiziertem DISCERN und JAMA-Kriterien.",
-    result:"YouTube-Videos waren länger (Median 1639 Sekunden) als TikTok (76 s) und Bilibili (89 s). Mediane GQS-Scores: YouTube 3,0, TikTok 2,0, Bilibili 2,0 (alle p&lt;0,001). Meisten Videos hatten lückenhafte Inhaltsabdeckung, besonders bei Risikofaktoren und Prävention. Qualitäts-Instrumente korrelierten stark untereinander (ρ=0,70–0,86).",
-    transfer:"China: Sprachgebundenes Material, aber Muster zur Informationsqualität auf Kurzform-Plattformen generalisierbar"
+    journal:"Patient Educ Couns", year:"2026", pmid:"43085189",
+    author:"Barbieri I et al.", pubdate:"22.11.2026",
+    added:"25.11.2026", doi:"10.1016/j.pec.2026.110409",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Multicenter Study"], errata:[],
+    title:"Psychoedukative Paarbezugs-Interventionen brauchen Organisationskultur-Wandel zur Umsetzung",
+    sum:"Qualitative Prozessevaluation (12 Interviews mit Gesundheitsfachleuten) eines italienischen RCT zu Barrieren und Förderfaktoren für Implementierung von FOCUS+ (Präsenz) und iFOCUS (web-basiert) bei fortgeschrittener Malignität für Patient–Angehörigen-Dyaden.",
+    result:"Barrieren: biomedizinisches Verständnis der Fachpersonen, ungünstige Einstellung von Dyaden gegenüber Psychoedukation, sozio-kulturelle Kontexte, Ressourcenmangel, Trainingsdefizite, Besonderheiten web-basierter Formate. Förderer: biopsychosoziale Haltung von Fachpersonen, positive Einstellung der Dyaden, Management-Unterstützung, Schulung in Humanisierung der Versorgung, Flexibilität und Kosteneffektivität der Interventionen. Implementierung ist multifaktorielle Aufgabe.",
+    transfer:"Italien, südeuropäisches Gesundheitssystem; Organisationskultur und Fachpersonen-Training zentral"
+  },
+  {
+    journal:"Patient Educ Couns", year:"2026", pmid:"43085184",
+    author:"Seck J et al.", pubdate:"20.11.2026",
+    added:"25.11.2026", doi:"10.1016/j.pec.2026.110414",
+    pubtype:["Journal Article", "Validation Study"], errata:[],
+    title:"Kurz-Fragebogen zur Gesundheitskompetenz in der Praxis validiert",
+    sum:"Deutsche Entwicklung und erste Validierung eines 11-Item-Fragebogens zur Messung von Health Literacy in klinischen Ambulanzen und Praxen an 333 Patienten.",
+    result:"Finale 11-Item-Version mit guter Modellpassung nach Rasch-Modellierung. Unidimensionalität bestätigt. Zuverlässigkeit: Personenreliabilität 0,83; Itemreliabilität 0,94. CFA zeigte exzellente Passung (CFI=0,99, GFI=0,95, AGFI=0,90, NFI=0,98). Sensitivität am unteren Ende des Spektrums begrenzt; weitere externe Validierung erforderlich.",
+    transfer:"Deutschland, Klinikdaten und deutschsprachige Entwicklung; vor Routineeinsatz weitere Validierung nötig"
+  },
+  {
+    journal:"Health Promot Int", year:"2026", pmid:"43227367",
+    author:"Carl J et al.", pubdate:"31.10.2026",
+    added:"22.12.2026", doi:"10.1093/heapro/daag182",
+    pubtype:["Journal Article"], errata:[],
+    title:"Berufliche Gesundheitskompetenz verbindet Allgemeine und Spezial-Fachkompetenz",
+    sum:"Psychometrische Netzwerkanalyse bei 1959 deutschen Arbeitnehmer:innen zur Struktur und Verknüpfung von genereller, berufsbezogener und domänenspezifischer (Ernährung, Bewegung) Health Literacy.",
+    result:"Netzwerk zeigte stark modulare Struktur mit Kompetenzen, die in ihren Konzeptualisierungen clusterten, aber selektiv verknüpft waren. Berufliche Health Literacy war Hauptquelle von Brückenkomptenzen, insbesondere: Fähigkeit zur kollaborativen Verbesserung von Arbeitsbedingungen (OHL_05), Verständnis von Sicherheitsanweisungen (OHL_03), Finden verständlicher Informationen (OHL_01). Ernährungs- und Bewegungskompetenz blieben weitgehend domänenbegrenzt. Health Literacy funktioniert als vernetztes System.",
+    transfer:"Deutschland, deutsche Arbeitnehmer:innen; berufliche Prävention und Betriebliche Gesundheitsförderung"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "21.12.2026";
+const RADAR_STAND = "22.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#healthliteracy";
 const RADAR_EIGENES = 5;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "21.12.2026";
+const ZUL_STAND = "22.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
@@ -2530,7 +2540,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "22.12.2026";
+const NEWS_STAND = "23.12.2026";
 const NEWS = [
   {titel:"Gemeinschaftsmarke „Die Gesundheitsinstitute“: BMG bündelt Kommunikation", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/gemeinschaftsmarke-die-gesundheitsinstitute-bmg-buendelt-kommunikation/"},
   {titel:"Gefährliche Fehlinformationen: Auf TikTok werden psychische Erkrankungen oft falsch dargestellt", datum:"2026-04-07", url:"https://www.monitor-versorgungsforschung.de/news/gefaehrliche-fehlinformationen-auf-tiktok-werden-psychische-erkrankungen-oft-falsch-dargestellt/"},

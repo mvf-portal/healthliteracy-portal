@@ -1,5 +1,134 @@
 [
  {
+  "pmid": "43227367",
+  "journal": "Health Promot Int",
+  "year": "2026",
+  "author": "Carl J et al.",
+  "pubdate": "31.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1093/heapro/daag182",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, deutsche Arbeitnehmer:innen; berufliche Prävention und Betriebliche Gesundheitsförderung",
+  "title": "Berufliche Gesundheitskompetenz verbindet Allgemeine und Spezial-Fachkompetenz",
+  "sum": "Psychometrische Netzwerkanalyse bei 1959 deutschen Arbeitnehmer:innen zur Struktur und Verknüpfung von genereller, berufsbezogener und domänenspezifischer (Ernährung, Bewegung) Health Literacy.",
+  "result": "Netzwerk zeigte stark modulare Struktur mit Kompetenzen, die in ihren Konzeptualisierungen clusterten, aber selektiv verknüpft waren. Berufliche Health Literacy war Hauptquelle von Brückenkomptenzen, insbesondere: Fähigkeit zur kollaborativen Verbesserung von Arbeitsbedingungen (OHL_05), Verständnis von Sicherheitsanweisungen (OHL_03), Finden verständlicher Informationen (OHL_01). Ernährungs- und Bewegungskompetenz blieben weitgehend domänenbegrenzt. Health Literacy funktioniert als vernetztes System.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43166419",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Biagi C et al.",
+  "pubdate": "25.11.2026",
+  "added": "10.12.2026",
+  "doi": "10.1016/j.pec.2026.110431",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbar deutsches Versicherungssystem; digitale Gesundheitstools systemabhängig",
+  "title": "Geringe Gesundheitskompetenz reduziert positive Erfahrung mit Partizipation um ein Drittel",
+  "sum": "Niederländische Querschnittsstudie zu Assoziationen zwischen Health Literacy und Erlebnissen von personenzentrierter Kommunikation, Shared Decision Making sowie Nutzung digitaler Gesundheitstools bei älteren Menschen mit Chronikerkrankungen.",
+  "result": "22 % der 1249 Älteren (≥60 Jahre) mit chronischer Erkrankung wiesen problematische Health Literacy auf. Diese Gruppe berichtete deutlich weniger positive Erfahrungen mit personenzentrierter Kommunikation und SDM sowie mehr Schwierigkeiten mit digitalen Tools. Health Literacy erklärte über Patientenmerkmale hinaus nur modeste zusätzliche Varianz in Kommunikationserlebnissen; als veränderbare Größe bleibt sie aber relevant.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43159798",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Wit T et al.",
+  "pubdate": "07.12.2026",
+  "added": "09.12.2026",
+  "doi": "10.1016/j.pec.2026.110458",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Sieben europäische Länder inkl. Deutschland, Österreich; Systeme mit unterschiedlichen SDM-Kulturen",
+  "title": "Krebspatienten wünschen sich Entscheidung zu Drittel – erleben aber Fachperson-Führung",
+  "sum": "Siebenländer-Studie (Niederlande, Dänemark, Spanien, Österreich, Schweden, Slowenien, UK) zu Unterschied zwischen bevorzugten und erlebten Entscheidungsrollen sowie Informationsformaten bei 2508 Krebspatienten.",
+  "result": "69 % der Patienten berichteten Informieren über Behandlungsoptionen (Spanne 36 % Schweden bis 95 % UK). Präferierte Rollen: 51 % kollaborativ, 26 % aktiv, 24 % passiv. Erlebte Rollen: 46 % passiv, 31 % kollaborativ, 23 % aktiv. Konkordanz zwischen Präferenz und Erlebnis 63 %. Entscheidungshilfe-Tools 33 % präferiert, aber nur 4 % erlebt. Deutsche und britische Patienten präferierten häufiger aktive Rollen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43110967",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Van Hooijdonk CMJ et al.",
+  "pubdate": "26.11.2026",
+  "added": "30.11.2026",
+  "doi": "10.1016/j.pec.2026.110422",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem; Sprachwechsel nötig für deutschsprachigen Kontext",
+  "title": "Teach-Back senkt Missverständnisse in der Apotheke um 20 Prozent",
+  "sum": "Niederländische Studie zu Häufigkeit, Formulierung und Wirksamkeit der Teach-Back-Methode in Apotheken-Erstberatungen bei Medikamentenabgabe.",
+  "result": "Teach-Back wurde in 86 % der 79 Konsultationen eingesetzt, verlängerte die Gespräche nicht (Dauer 1,5 Min.). In 20 % der Fälle (16 von 79) offenbarte Teach-Back teilweise oder vollständig fehlendes Verständnis, das anschließend korrigiert wurde – überwiegend Verständnislücken bei Dosierungsfrequenz und Anwendungsbedingungen. Patienten antworteten zumeist sachlich korrekt, aber unvollständig (dosierung erwähnt, Bedingungen nicht).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43085189",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Barbieri I et al.",
+  "pubdate": "22.11.2026",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.pec.2026.110409",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, südeuropäisches Gesundheitssystem; Organisationskultur und Fachpersonen-Training zentral",
+  "title": "Psychoedukative Paarbezugs-Interventionen brauchen Organisationskultur-Wandel zur Umsetzung",
+  "sum": "Qualitative Prozessevaluation (12 Interviews mit Gesundheitsfachleuten) eines italienischen RCT zu Barrieren und Förderfaktoren für Implementierung von FOCUS+ (Präsenz) und iFOCUS (web-basiert) bei fortgeschrittener Malignität für Patient–Angehörigen-Dyaden.",
+  "result": "Barrieren: biomedizinisches Verständnis der Fachpersonen, ungünstige Einstellung von Dyaden gegenüber Psychoedukation, sozio-kulturelle Kontexte, Ressourcenmangel, Trainingsdefizite, Besonderheiten web-basierter Formate. Förderer: biopsychosoziale Haltung von Fachpersonen, positive Einstellung der Dyaden, Management-Unterstützung, Schulung in Humanisierung der Versorgung, Flexibilität und Kosteneffektivität der Interventionen. Implementierung ist multifaktorielle Aufgabe.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43085185",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Sauterey B et al.",
+  "pubdate": "24.11.2026",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.pec.2026.110411",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, südeuropäisches Gesundheitssystem; Hybrid-Format u. Digitalisierung lokal anpassbar",
+  "title": "Hybrid-Schulung (präsenz + digital) erhöht Adhärenz bei Brustkrebstherapie auf 92 Prozent",
+  "sum": "Französische Machbarkeitsstudie eines hybriden Patienten-Schulungssystems (Gruppen-Workshop zu Beginn der Therapie, personalisierte digitale Nachverfolgung nach 4 und 18 Monaten) bei 441 Frauen mit Brustkrebs unter Hormontherapie.",
+  "result": "441 Frauen besuchten Workshop, 404 (91,6 %) registrierten sich zur digitalen Nachverfolgung. Effektive Partizipationsquoten: 80,9 % (T2), 69,3 % (T3). Zufriedenheit sehr hoch: 99 % (T2), 98 % (T3). Wahrgenommene Vorteile: 78 % (T2), 60 % (T3) bei Nebenwirkungsmanagement; 64 % (T3) wussten, welche Fachperson zu kontaktieren; 94 % (T2), 73 % (T3) adoptierten gesundheitsfördernde Verhaltensweisen. Therapie-Abbruchquote nach 18 Monaten 8 %. Feasible und angenommen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43085184",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Seck J et al.",
+  "pubdate": "20.11.2026",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.pec.2026.110414",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Klinikdaten und deutschsprachige Entwicklung; vor Routineeinsatz weitere Validierung nötig",
+  "title": "Kurz-Fragebogen zur Gesundheitskompetenz in der Praxis validiert",
+  "sum": "Deutsche Entwicklung und erste Validierung eines 11-Item-Fragebogens zur Messung von Health Literacy in klinischen Ambulanzen und Praxen an 333 Patienten.",
+  "result": "Finale 11-Item-Version mit guter Modellpassung nach Rasch-Modellierung. Unidimensionalität bestätigt. Zuverlässigkeit: Personenreliabilität 0,83; Itemreliabilität 0,94. CFA zeigte exzellente Passung (CFI=0,99, GFI=0,95, AGFI=0,90, NFI=0,98). Sensitivität am unteren Ende des Spektrums begrenzt; weitere externe Validierung erforderlich.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43218480",
   "journal": "BMC Womens Health",
   "year": "2026",

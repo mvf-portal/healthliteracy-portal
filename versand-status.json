@@ -1,31 +1,32 @@
 {
  "hub": "Knowledge-Hub Gesundheitskompetenz",
  "domain": "healthliteracy.m-vf.de",
- "datum": "2026-12-22",
+ "datum": "2026-12-23",
  "stand": "terminiert",
- "titel": "MVF Gesundheitskompetenz-Newsletter 22.12.2026",
- "betreff": "Neueste Studien - Gesundheitskompetenz – 22. Dezember 2026",
- "anzahl": 6,
+ "titel": "MVF Gesundheitskompetenz-Newsletter 23.12.2026",
+ "betreff": "Neueste Studien - Gesundheitskompetenz – 23. Dezember 2026",
+ "anzahl": 7,
  "pmids": [
-  "43218480",
-  "43218470",
-  "43218316",
-  "43216260",
-  "43213899",
-  "43212607"
+  "43227367",
+  "43166419",
+  "43159798",
+  "43110967",
+  "43085189",
+  "43085185",
+  "43085184"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100755",
- "termin_utc": "2026-12-22T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100781",
+ "termin_utc": "2026-12-23T09:00:00+00:00",
  "empfaenger": 20,
- "listengroesse": 5846,
+ "listengroesse": 5840,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 163,
-  "pool": 31,
-  "gewaehlt": 6,
-  "neu": 6
+  "bekannt": 151,
+  "pool": 37,
+  "gewaehlt": 7,
+  "neu": 7
  },
  "rubriken": {
   "news": "96b5c6456e916381"
