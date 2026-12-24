@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43229169",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Fusiak J et al.",
+  "pubdate": "18.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12911-026-03987-z",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, LMU München; Systemvergleichbarkeit mit dt. Versicherungssystem gegeben.",
+  "title": "Strukturierte Entscheidungshilfe mit Präferenzabklärung verbessert Verständnis bei Behandlungswahl",
+  "sum": "Entwicklung und qualitative Bewertung von EPAMed-MS, einer webgestützten Entscheidungshilfe für MS-Patienten, die evidenzbasierte Informationen, strukturierte Präferenzklärung und Vorbereitung auf das Arztgespräch integriert.",
+  "result": "Bei acht Nutzertests (3 MS-Patienten, 3 CML-Patienten, 2 Kliniker) bewerteten Teilnehmer den Prototyp als verständlich und potenziell nützlich zur Vorbereitung; kritische Punkte: klarere Terminologie, größere Schriftgröße, kürzere Elicitierungsphase nötig.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229106",
+  "journal": "BMC Med Educ",
+  "year": "2026",
+  "author": "Jensen CB et al.",
+  "pubdate": "02.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12909-026-10498-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, vergleichbares Ausbildungssystem; Erkenntnisse zur Hierarchie von Wissen gelten über Länder hinweg.",
+  "title": "Strukturelle Barrieren beim Einbezug von Patienten in Pflegeausbildung: Norwegen",
+  "sum": "Qualitative Studie mit sechs Lehrenden, drei Studierenden und sechs Patienten/Angehörigen zur Identifikation von Hürden und Förderfaktoren für aktive Patientenbeteiligung in der Pflegausbildung in Norwegen.",
+  "result": "Drei Hauptthemen: (1) hierarchische Geringschätzung von Patientenerfahrung, (2) fehlende formale Vorgaben und Strukturen (Beteiligung hängt von Einzelinitiative ab), (3) Bedarf für Schulung von Patienten und Lehrenden. Ohne formale Anforderungen bleibt Beteiligung inkonsistent.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229101",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Yang J et al.",
+  "pubdate": "05.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12889-026-29786-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, aber Vergleichbarkeit mit Deutschland gering (Tabakregelung, Raucherquoten unterschiedlich).",
+  "title": "Gesundheitskompetenz schützt vor Mehrfachtabakkonsum, nicht aber vor Abstinenzversuchen",
+  "sum": "Bevölkerungsstichprobe von 11.346 koreanischen Erwachsenen (2023–2024 KNHANES) zur Analyse des Zusammenhangs zwischen Health Literacy, Rauchmustern (konventionelle Zigaretten, Erhitzungsprodukte, E-Zigaretten) und Rauchstoppverhalten.",
+  "result": "Unzureichende Health Literacy war mit höherer Wahrscheinlichkeit für Mehrfachtabakkonsum verbunden (RRR=1,43, KI 1,13–1,82 vs. Nichtraucher). Kein signifikanter Unterschied bei Abstinenzversuchen oder Absicht, innerhalb von 6 Monaten zu rauchen. Health Literacy schützt vor Produktdiversität, nicht vor Versuchen.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43227373",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Fisher E et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2196/90949",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK, aber Systemaspekte (Fernbeteiligung chronisch kranker Patienten) gelten universell.",
+  "title": "Online-Forschungsplattform verbessert Partizipation von ALS-Patienten an Studien",
+  "sum": "Entwicklung und Pilotstudie einer Online-Forschungsplattform (Join MND Research) zur Ermöglichung von ferngestützter Rekrutierung und Langzeitdatenerfassung (Patient-Reported Outcomes) bei Motoneuronerkrankungen im Vereinigten Königreich.",
+  "result": "In 12 Monaten: 100 ALS-Patienten registriert, 9 Studien nutzen Plattform, 3635 von 4893 Fragebögen ausgefüllt (74,3 %), etwa 75 % Vollständigkeitsrate über 12 Monate. Interviews mit 28 Stakeholdern zeigten vier Themen: Gesundheitsverschlechterung/Belastung, Nutzen der Zentralisierung, Implementierungsbedarf, Hybrid-Ansatz gewünscht.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43213947",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Chen J et al.",
+  "pubdate": "04.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.3389/fpubh.2026.1992540",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Frage nach Verständnis und Angst transkulturell relevant; Sprachgebundenheit höher.",
+  "title": "Digitale Gesundheitskompetenz reduziert Angst bei widersprüchlicher Schwangerschaftsinformation online",
+  "sum": "Querschnittsstudie mit 213 Schwangeren in Shanghai zur Assoziation zwischen digitaler Health Literacy, wahrgenommenen widersprüchlichen oder schwer verständlichen Online-Informationen und Schwangerschaftsangst.",
+  "result": "Mittlere digitale Health Literacy 31,83±4,57, Angst 24,09±5,76. Höhere digitale Kompetenz assoziiert mit niedriger Angst (ρ=–0,337, p<0,001). Bereinigter Koeffizient vor Kontextvariablen –0,314, danach –0,217 (KI –0,431 bis –0,002). 89,7 % hatten Exposition zu widersprüchlichen Informationen; Nicht-Exposition reduzierte Angst um 6,17 Punkte. Diversität der Informationsquellen schwach negativ assoziiert mit Angst.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "42926169",
+  "journal": "Res Social Adm Pharm",
+  "year": "2026",
+  "author": "Voicu B et al.",
+  "pubdate": "22.10.2026",
+  "added": "24.10.2026",
+  "doi": "10.1016/j.sapharm.2026.10.154",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Rumänien, aber auch EU-Land mit ähnlichen Versorgungsstrukturen; Erkenntnisse zu Misinformation universell.",
+  "title": "Health Literacy senkt Risiko für Falscharzneien, Desinformation erhöht es deutlich",
+  "sum": "Nationale repräsentative Befragung von 1200 rumänischen Erwachsenen (2024) zu Faktoren assoziiert mit Bereitschaft zum Konsum von Falscharzneien mittels multilevel-Modellen.",
+  "result": "Gesamtbereitschaft niedrig (Mittelwert 1,75 auf 0–10-Skala), 72 % lehnen komplett ab. Desinformation erhöht Risiko signifikant, ebenso Abhängigkeit von nicht-professioneller medizinischer Beratung und Wohnort mit niedriger Versorgungsdichte. Health Literacy und Desinformationsresistenz wirken stark protektiv mit signifikantem Interaktionseffekt.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43227367",
   "journal": "Health Promot Int",
   "year": "2026",

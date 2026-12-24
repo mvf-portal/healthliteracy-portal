@@ -2452,78 +2452,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "24. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43159798",
-    author:"Wit T et al.", pubdate:"07.12.2026",
-    added:"09.12.2026", doi:"10.1016/j.pec.2026.110458",
+    journal:"JMIR Form Res", year:"2026", pmid:"43227373",
+    author:"Fisher E et al.", pubdate:"22.12.2026",
+    added:"22.12.2026", doi:"10.2196/90949",
     pubtype:["Journal Article"], errata:[],
-    title:"Krebspatienten wünschen sich Entscheidung zu Drittel – erleben aber Fachperson-Führung",
-    sum:"Siebenländer-Studie (Niederlande, Dänemark, Spanien, Österreich, Schweden, Slowenien, UK) zu Unterschied zwischen bevorzugten und erlebten Entscheidungsrollen sowie Informationsformaten bei 2508 Krebspatienten.",
-    result:"69 % der Patienten berichteten Informieren über Behandlungsoptionen (Spanne 36 % Schweden bis 95 % UK). Präferierte Rollen: 51 % kollaborativ, 26 % aktiv, 24 % passiv. Erlebte Rollen: 46 % passiv, 31 % kollaborativ, 23 % aktiv. Konkordanz zwischen Präferenz und Erlebnis 63 %. Entscheidungshilfe-Tools 33 % präferiert, aber nur 4 % erlebt. Deutsche und britische Patienten präferierten häufiger aktive Rollen.",
-    transfer:"Sieben europäische Länder inkl. Deutschland, Österreich; Systeme mit unterschiedlichen SDM-Kulturen"
+    title:"Online-Forschungsplattform verbessert Partizipation von ALS-Patienten an Studien",
+    sum:"Entwicklung und Pilotstudie einer Online-Forschungsplattform (Join MND Research) zur Ermöglichung von ferngestützter Rekrutierung und Langzeitdatenerfassung (Patient-Reported Outcomes) bei Motoneuronerkrankungen im Vereinigten Königreich.",
+    result:"In 12 Monaten: 100 ALS-Patienten registriert, 9 Studien nutzen Plattform, 3635 von 4893 Fragebögen ausgefüllt (74,3 %), etwa 75 % Vollständigkeitsrate über 12 Monate. Interviews mit 28 Stakeholdern zeigten vier Themen: Gesundheitsverschlechterung/Belastung, Nutzen der Zentralisierung, Implementierungsbedarf, Hybrid-Ansatz gewünscht.",
+    transfer:"UK, aber Systemaspekte (Fernbeteiligung chronisch kranker Patienten) gelten universell."
   },
   {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43110967",
-    author:"Van Hooijdonk CMJ et al.", pubdate:"26.11.2026",
-    added:"30.11.2026", doi:"10.1016/j.pec.2026.110422",
+    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43229169",
+    author:"Fusiak J et al.", pubdate:"18.12.2026",
+    added:"22.12.2026", doi:"10.1186/s12911-026-03987-z",
+    pubtype:["Journal Article", "Research Support, Non-U.S. Gov't"], errata:[],
+    title:"Strukturierte Entscheidungshilfe mit Präferenzabklärung verbessert Verständnis bei Behandlungswahl",
+    sum:"Entwicklung und qualitative Bewertung von EPAMed-MS, einer webgestützten Entscheidungshilfe für MS-Patienten, die evidenzbasierte Informationen, strukturierte Präferenzklärung und Vorbereitung auf das Arztgespräch integriert.",
+    result:"Bei acht Nutzertests (3 MS-Patienten, 3 CML-Patienten, 2 Kliniker) bewerteten Teilnehmer den Prototyp als verständlich und potenziell nützlich zur Vorbereitung; kritische Punkte: klarere Terminologie, größere Schriftgröße, kürzere Elicitierungsphase nötig.",
+    transfer:"Deutschland, LMU München; Systemvergleichbarkeit mit dt. Versicherungssystem gegeben."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43213947",
+    author:"Chen J et al.", pubdate:"04.12.2026",
+    added:"19.12.2026", doi:"10.3389/fpubh.2026.1992540",
     pubtype:["Journal Article"], errata:[],
-    title:"Teach-Back senkt Missverständnisse in der Apotheke um 20 Prozent",
-    sum:"Niederländische Studie zu Häufigkeit, Formulierung und Wirksamkeit der Teach-Back-Methode in Apotheken-Erstberatungen bei Medikamentenabgabe.",
-    result:"Teach-Back wurde in 86 % der 79 Konsultationen eingesetzt, verlängerte die Gespräche nicht (Dauer 1,5 Min.). In 20 % der Fälle (16 von 79) offenbarte Teach-Back teilweise oder vollständig fehlendes Verständnis, das anschließend korrigiert wurde – überwiegend Verständnislücken bei Dosierungsfrequenz und Anwendungsbedingungen. Patienten antworteten zumeist sachlich korrekt, aber unvollständig (dosierung erwähnt, Bedingungen nicht).",
-    transfer:"Niederlande, vergleichbares Versicherungssystem; Sprachwechsel nötig für deutschsprachigen Kontext"
+    title:"Digitale Gesundheitskompetenz reduziert Angst bei widersprüchlicher Schwangerschaftsinformation online",
+    sum:"Querschnittsstudie mit 213 Schwangeren in Shanghai zur Assoziation zwischen digitaler Health Literacy, wahrgenommenen widersprüchlichen oder schwer verständlichen Online-Informationen und Schwangerschaftsangst.",
+    result:"Mittlere digitale Health Literacy 31,83±4,57, Angst 24,09±5,76. Höhere digitale Kompetenz assoziiert mit niedriger Angst (ρ=–0,337, p&lt;0,001). Bereinigter Koeffizient vor Kontextvariablen –0,314, danach –0,217 (KI –0,431 bis –0,002). 89,7 % hatten Exposition zu widersprüchlichen Informationen; Nicht-Exposition reduzierte Angst um 6,17 Punkte. Diversität der Informationsquellen schwach negativ assoziiert mit Angst.",
+    transfer:"China, aber Frage nach Verständnis und Angst transkulturell relevant; Sprachgebundenheit höher."
   },
   {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43166419",
-    author:"Biagi C et al.", pubdate:"25.11.2026",
-    added:"10.12.2026", doi:"10.1016/j.pec.2026.110431",
+    journal:"Res Social Adm Pharm", year:"2026", pmid:"42926169",
+    author:"Voicu B et al.", pubdate:"22.10.2026",
+    added:"24.10.2026", doi:"10.1016/j.sapharm.2026.10.154",
     pubtype:["Journal Article"], errata:[],
-    title:"Geringe Gesundheitskompetenz reduziert positive Erfahrung mit Partizipation um ein Drittel",
-    sum:"Niederländische Querschnittsstudie zu Assoziationen zwischen Health Literacy und Erlebnissen von personenzentrierter Kommunikation, Shared Decision Making sowie Nutzung digitaler Gesundheitstools bei älteren Menschen mit Chronikerkrankungen.",
-    result:"22 % der 1249 Älteren (≥60 Jahre) mit chronischer Erkrankung wiesen problematische Health Literacy auf. Diese Gruppe berichtete deutlich weniger positive Erfahrungen mit personenzentrierter Kommunikation und SDM sowie mehr Schwierigkeiten mit digitalen Tools. Health Literacy erklärte über Patientenmerkmale hinaus nur modeste zusätzliche Varianz in Kommunikationserlebnissen; als veränderbare Größe bleibt sie aber relevant.",
-    transfer:"Niederlande, vergleichbar deutsches Versicherungssystem; digitale Gesundheitstools systemabhängig"
+    title:"Health Literacy senkt Risiko für Falscharzneien, Desinformation erhöht es deutlich",
+    sum:"Nationale repräsentative Befragung von 1200 rumänischen Erwachsenen (2024) zu Faktoren assoziiert mit Bereitschaft zum Konsum von Falscharzneien mittels multilevel-Modellen.",
+    result:"Gesamtbereitschaft niedrig (Mittelwert 1,75 auf 0–10-Skala), 72 % lehnen komplett ab. Desinformation erhöht Risiko signifikant, ebenso Abhängigkeit von nicht-professioneller medizinischer Beratung und Wohnort mit niedriger Versorgungsdichte. Health Literacy und Desinformationsresistenz wirken stark protektiv mit signifikantem Interaktionseffekt.",
+    transfer:"Rumänien, aber auch EU-Land mit ähnlichen Versorgungsstrukturen; Erkenntnisse zu Misinformation universell."
   },
   {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43085185",
-    author:"Sauterey B et al.", pubdate:"24.11.2026",
-    added:"25.11.2026", doi:"10.1016/j.pec.2026.110411",
+    journal:"BMC Public Health", year:"2026", pmid:"43229101",
+    author:"Yang J et al.", pubdate:"05.10.2026",
+    added:"22.12.2026", doi:"10.1186/s12889-026-29786-9",
     pubtype:["Journal Article"], errata:[],
-    title:"Hybrid-Schulung (präsenz + digital) erhöht Adhärenz bei Brustkrebstherapie auf 92 Prozent",
-    sum:"Französische Machbarkeitsstudie eines hybriden Patienten-Schulungssystems (Gruppen-Workshop zu Beginn der Therapie, personalisierte digitale Nachverfolgung nach 4 und 18 Monaten) bei 441 Frauen mit Brustkrebs unter Hormontherapie.",
-    result:"441 Frauen besuchten Workshop, 404 (91,6 %) registrierten sich zur digitalen Nachverfolgung. Effektive Partizipationsquoten: 80,9 % (T2), 69,3 % (T3). Zufriedenheit sehr hoch: 99 % (T2), 98 % (T3). Wahrgenommene Vorteile: 78 % (T2), 60 % (T3) bei Nebenwirkungsmanagement; 64 % (T3) wussten, welche Fachperson zu kontaktieren; 94 % (T2), 73 % (T3) adoptierten gesundheitsfördernde Verhaltensweisen. Therapie-Abbruchquote nach 18 Monaten 8 %. Feasible und angenommen.",
-    transfer:"Frankreich, südeuropäisches Gesundheitssystem; Hybrid-Format u. Digitalisierung lokal anpassbar"
+    title:"Gesundheitskompetenz schützt vor Mehrfachtabakkonsum, nicht aber vor Abstinenzversuchen",
+    sum:"Bevölkerungsstichprobe von 11.346 koreanischen Erwachsenen (2023–2024 KNHANES) zur Analyse des Zusammenhangs zwischen Health Literacy, Rauchmustern (konventionelle Zigaretten, Erhitzungsprodukte, E-Zigaretten) und Rauchstoppverhalten.",
+    result:"Unzureichende Health Literacy war mit höherer Wahrscheinlichkeit für Mehrfachtabakkonsum verbunden (RRR=1,43, KI 1,13–1,82 vs. Nichtraucher). Kein signifikanter Unterschied bei Abstinenzversuchen oder Absicht, innerhalb von 6 Monaten zu rauchen. Health Literacy schützt vor Produktdiversität, nicht vor Versuchen.",
+    transfer:"Südkorea, aber Vergleichbarkeit mit Deutschland gering (Tabakregelung, Raucherquoten unterschiedlich)."
   },
   {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43085189",
-    author:"Barbieri I et al.", pubdate:"22.11.2026",
-    added:"25.11.2026", doi:"10.1016/j.pec.2026.110409",
-    pubtype:["Journal Article", "Randomized Controlled Trial", "Multicenter Study"], errata:[],
-    title:"Psychoedukative Paarbezugs-Interventionen brauchen Organisationskultur-Wandel zur Umsetzung",
-    sum:"Qualitative Prozessevaluation (12 Interviews mit Gesundheitsfachleuten) eines italienischen RCT zu Barrieren und Förderfaktoren für Implementierung von FOCUS+ (Präsenz) und iFOCUS (web-basiert) bei fortgeschrittener Malignität für Patient–Angehörigen-Dyaden.",
-    result:"Barrieren: biomedizinisches Verständnis der Fachpersonen, ungünstige Einstellung von Dyaden gegenüber Psychoedukation, sozio-kulturelle Kontexte, Ressourcenmangel, Trainingsdefizite, Besonderheiten web-basierter Formate. Förderer: biopsychosoziale Haltung von Fachpersonen, positive Einstellung der Dyaden, Management-Unterstützung, Schulung in Humanisierung der Versorgung, Flexibilität und Kosteneffektivität der Interventionen. Implementierung ist multifaktorielle Aufgabe.",
-    transfer:"Italien, südeuropäisches Gesundheitssystem; Organisationskultur und Fachpersonen-Training zentral"
-  },
-  {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43085184",
-    author:"Seck J et al.", pubdate:"20.11.2026",
-    added:"25.11.2026", doi:"10.1016/j.pec.2026.110414",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Kurz-Fragebogen zur Gesundheitskompetenz in der Praxis validiert",
-    sum:"Deutsche Entwicklung und erste Validierung eines 11-Item-Fragebogens zur Messung von Health Literacy in klinischen Ambulanzen und Praxen an 333 Patienten.",
-    result:"Finale 11-Item-Version mit guter Modellpassung nach Rasch-Modellierung. Unidimensionalität bestätigt. Zuverlässigkeit: Personenreliabilität 0,83; Itemreliabilität 0,94. CFA zeigte exzellente Passung (CFI=0,99, GFI=0,95, AGFI=0,90, NFI=0,98). Sensitivität am unteren Ende des Spektrums begrenzt; weitere externe Validierung erforderlich.",
-    transfer:"Deutschland, Klinikdaten und deutschsprachige Entwicklung; vor Routineeinsatz weitere Validierung nötig"
-  },
-  {
-    journal:"Health Promot Int", year:"2026", pmid:"43227367",
-    author:"Carl J et al.", pubdate:"31.10.2026",
-    added:"22.12.2026", doi:"10.1093/heapro/daag182",
+    journal:"BMC Med Educ", year:"2026", pmid:"43229106",
+    author:"Jensen CB et al.", pubdate:"02.10.2026",
+    added:"22.12.2026", doi:"10.1186/s12909-026-10498-y",
     pubtype:["Journal Article"], errata:[],
-    title:"Berufliche Gesundheitskompetenz verbindet Allgemeine und Spezial-Fachkompetenz",
-    sum:"Psychometrische Netzwerkanalyse bei 1959 deutschen Arbeitnehmer:innen zur Struktur und Verknüpfung von genereller, berufsbezogener und domänenspezifischer (Ernährung, Bewegung) Health Literacy.",
-    result:"Netzwerk zeigte stark modulare Struktur mit Kompetenzen, die in ihren Konzeptualisierungen clusterten, aber selektiv verknüpft waren. Berufliche Health Literacy war Hauptquelle von Brückenkomptenzen, insbesondere: Fähigkeit zur kollaborativen Verbesserung von Arbeitsbedingungen (OHL_05), Verständnis von Sicherheitsanweisungen (OHL_03), Finden verständlicher Informationen (OHL_01). Ernährungs- und Bewegungskompetenz blieben weitgehend domänenbegrenzt. Health Literacy funktioniert als vernetztes System.",
-    transfer:"Deutschland, deutsche Arbeitnehmer:innen; berufliche Prävention und Betriebliche Gesundheitsförderung"
+    title:"Strukturelle Barrieren beim Einbezug von Patienten in Pflegeausbildung: Norwegen",
+    sum:"Qualitative Studie mit sechs Lehrenden, drei Studierenden und sechs Patienten/Angehörigen zur Identifikation von Hürden und Förderfaktoren für aktive Patientenbeteiligung in der Pflegausbildung in Norwegen.",
+    result:"Drei Hauptthemen: (1) hierarchische Geringschätzung von Patientenerfahrung, (2) fehlende formale Vorgaben und Strukturen (Beteiligung hängt von Einzelinitiative ab), (3) Bedarf für Schulung von Patienten und Lehrenden. Ohne formale Anforderungen bleibt Beteiligung inkonsistent.",
+    transfer:"Norwegen, vergleichbares Ausbildungssystem; Erkenntnisse zur Hierarchie von Wissen gelten über Länder hinweg."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2548,7 +2538,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "23.12.2026";
+const NEWS_STAND = "24.12.2026";
 const NEWS = [
   {titel:"Gemeinschaftsmarke „Die Gesundheitsinstitute“: BMG bündelt Kommunikation", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/gemeinschaftsmarke-die-gesundheitsinstitute-bmg-buendelt-kommunikation/"},
   {titel:"Gefährliche Fehlinformationen: Auf TikTok werden psychische Erkrankungen oft falsch dargestellt", datum:"2026-04-07", url:"https://www.monitor-versorgungsforschung.de/news/gefaehrliche-fehlinformationen-auf-tiktok-werden-psychische-erkrankungen-oft-falsch-dargestellt/"},
