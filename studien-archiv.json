@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43239491",
+  "journal": "Health Promot Int",
+  "year": "2026",
+  "author": "Koelmans I et al.",
+  "pubdate": "31.10.2026",
+  "added": "24.12.2026",
+  "doi": "10.1093/heapro/daag187",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Pragmatic Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Niederlande mit vergleichbarem Versicherungssystem; Rekrutierungsmängel als Hürde übertragbar.",
+  "title": "Community-Schulung zu Gesundheitskompetenz: Kosten-Effektivität trotz fehlender primärer Wirkung",
+  "sum": "Cluster-randomisierte Studie zur Effektivität und Kosteneffizienz eines niederländischen Community-Programms zur Stärkung von Health Literacy für Erwachsene mit einem Schwerpunkt auf positive Gesundheit.",
+  "result": "75–85 % Wahrscheinlichkeit für Kosteneffektivität je nach Zahlungsbereitschaftsschwelle, Produktivitätskostenreduktionen führten zu Einsparungen. Keine signifikanten Effekte auf primäre und sekundäre Outcomes; kritisch: Intervention erreichte Zielpopulation (Menschen mit Limited Health Literacy) unzureichend.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235471",
+  "journal": "BMC Psychol",
+  "year": "2026",
+  "author": "Yiğitalp G et al.",
+  "pubdate": "05.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s40359-026-05594-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei mit diversen Bevölkerungsgruppen; Ethno-kulturelle Dimension von Health Literacy und Verhaltensumsetzung.",
+  "title": "Gesundheitsvertrauen und Prävention: Ethnische Unterschiede in Brustkrebs-Vorsorge und Health Literacy",
+  "sum": "Querschnittsstudie mit 403 Frauen verschiedener ethnischer Gruppen (Türkei) zu Zusammenhängen zwischen Elternstilen, Health Literacy und Brustkrebs-Präventionsverhalten.",
+  "result": "Türkinnen hatten höhere Health Literacy (interaktiv und kritisch) als Kurdinnen, Araber:innen und Assyrerin:innen (p < 0,001); Health Literacy sagte Präventionsverhalten vorher (β = 0,236–0,505, je nach Ethnie, p ≤ 0,021). Unterschiede in Früherkennungsraten: 64,0 % (Assyrerinnen) vs. 22,8 % (Kurdinnen).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235370",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Vo TN et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15734-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vietnam mit ähnlich gering ausgestatteter Grundversorgung; kontextualisierteBildungsapproachen international relevant.",
+  "title": "Bluthochdruck mit niedriger Health Literacy: Barrieren beim Selbstmanagement",
+  "sum": "Qualitative Studie mit Interviews von Patient:innen mit Hypertonie und niedriger Health Literacy sowie Fachpersonen in Vietnam zu Erfahrungen, Förderfaktoren und Barrieren der Selbstmanagement-Edukation.",
+  "result": "Drei Themen: (1) begrenzte Auseinandersetzung mit Gesundheitsinformation und Selbstmanagement; (2) Lernen durch interpersonale und klinische Interaktionen; (3) Hürden der Alltagsumsetzung. Persistent barrieren reduzieren Fähigkeit zur Informationsnutzung; Bedarf an zielgerichteten Programmen mit klaren, umsetzbaren Schritten, Familieneinbindung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43227144",
+  "journal": "Health Educ Res",
+  "year": "2026",
+  "author": "Barsasella D et al.",
+  "pubdate": "09.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1093/her/cyag040",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indonesien/Thailand; Professionelle Rolle der Mediation zwischen KI und Patient:innen ist systemübergreifend relevant.",
+  "title": "ChatGPT in der Diabetesschulung: Professionelle Bewertung von KI als Lehrbegleiter",
+  "sum": "Qualitative Studie mit 15 zertifizierten Diabetesschuler:innen zu ihren Erfahrungen mit ChatGPT als Ressource in der Patientenedukation.",
+  "result": "Drei Kernthemen: ChatGPT verbessert Effizienz und ermöglicht Personalisierung, schafft aber Spannungen zwischen professionellem Urteil und KI-Empfehlungen; Educator:innen als kritische Gatekeeper für Verifikation und Kontextualisierung; ethische Safeguards erforderlich für sichere, patientenzentrierte Nutzung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43225019",
+  "journal": "Nurs Open",
+  "year": "2026",
+  "author": "Cheng MT et al.",
+  "pubdate": "Dez. 2026",
+  "added": "22.12.2026",
+  "doi": "10.1002/nop2.71069",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Taiwan, ländliche Regionen; kontextabhängige Entwicklung von Health Literacy und Versorgungsgerechtigkeit auch für Deutschland relevant.",
+  "title": "Wie Alltag Health Literacy formt: Erfahrungen von Patient:innen in ländlichen Räumen",
+  "sum": "Deskriptive phänomenologische Studie mit 12 älteren und mittelalten Patient:innen mit Hypertonie aus ländlichen Regionen (Taiwan) zu ihren Erfahrungen bei der Entwicklung von Health Literacy.",
+  "result": "Vier Themen: (1) begrenzte, sich entwickelnde Auseinandersetzung mit Gesundheitsinformation; (2) Lernen durch interpersonale und klinische Interaktionen; (3) Schwierigkeiten beim Umsetzen von Selbstpflege; (4) Entwicklung von Selbstpflege und Gesundheitsentscheidungen. Health Literacy als gradueller, erfahrungsbasierter Prozess, geformt durch Alltag, soziale Interaktionen und lokale Rahmenbedingungen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43219248",
+  "journal": "Health Expect",
+  "year": "2026",
+  "author": "Uddin S",
+  "pubdate": "Dez. 2026",
+  "added": "21.12.2026",
+  "doi": "10.1111/hex.70975",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "NHS England, direktübertragbar auf deutsche Versorgungsverbünde; Accountability-Mechanismen systemunabhängig.",
+  "title": "Patientenerfahrung als Handlungsgrundlage: Strukturelle Modelle für Organisationsverantwortung",
+  "sum": "Reflektive Analyse eines NHS-Governors über die Distanz zwischen einzelnen Servicequalitäten und der Patient Journey über Organisationsgrenzen sowie Mechanismen zur Institutionalisierung von Patientenverantwortlichkeit.",
+  "result": "Kernaussage: Patientenbeteiligung über Beschwerdemanagement hinaus erfordert strukturelle Verankerung durch Patient-Journey-Tracer, benannte Executive Owner, dokumentierte Entscheidungen und Board-Oversight; wiederholt fragmentierte Versorgung bei unzureichender Organisationskommunikation.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43229169",
   "journal": "BMC Med Inform Decis Mak",
   "year": "2026",
