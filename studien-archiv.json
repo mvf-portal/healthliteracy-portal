@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43242517",
+  "journal": "Health Expect",
+  "year": "2027",
+  "author": "Synnot A et al.",
+  "pubdate": "Feb. 2027",
+  "added": "26.12.2026",
+  "doi": "10.1111/hex.71001",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, vergleichbar deutschem Versorgungsauftrag; Beteiligungsstrukturen systemübergreifend übertragbar",
+  "title": "Patientenbeteiligung an Leitlinienentwicklung: Strukturelle Einbindung in Schwangerschafts- und Wochenbett-Versorgung",
+  "sum": "Qualitative Prozessevaluation der strukturierten Beteiligung von Frauen mit Erfahrung in Schwangerschaft und Wochenbett an der Entwicklung von Living Guidelines mit regelmäßiger Datenerfassung zu Zufriedenheit und Auswirkungen.",
+  "result": "Panelmitglieder und Fachpersonen berichteten hohe Zufriedenheit mit dem Beteiligungsansatz; Frauen mit Erfahrung bewerteten die inklusive und unterstützende Natur als wertvoll (u.a. peer-Vernetzung, Kapazitätssteigerung zur Selbstvertretung). Das Panel beeinflusste die Leitlinienempfehlungen substantiell durch Sprachveränderungen, Rahmung und neue Empfehlungen und machte Leitlinien patientenzentrierter – die Beteiligung war kritisch für Leitlinienerfolg.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43242112",
+  "journal": "Acad Emerg Med",
+  "year": "2026",
+  "author": "Schoenfeld EM et al.",
+  "pubdate": "Dez. 2026",
+  "added": "25.12.2026",
+  "doi": "10.1111/acem.70458",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "USA; übertragbar nur für SDM-Mechnik, nicht Gesundheitssystem",
+  "title": "Entscheidungshilfe verbessert Wissen bei Nierensteinen – ähnliche Strahlenbelastung",
+  "sum": "Pilot-RCT mit 95 Patienten (18–55 Jahre) mit Verdacht auf unkompliziertes Nierenkolik-Syndrom: Vergleich der Kidney Stone Choice Entscheidungshilfe versus Standardversorgung auf Shared Decision Making, Patientenwissen, Strahlenbelastung (kumulativ) und Sicherheit.",
+  "result": "Wissens-Scores waren leicht höher in der Entscheidungshilfen-Gruppe (7,96 vs. 7,16; Differenz 0,8, 95%-KI 0,1–1,5). Strahlenbelastung war ähnlich. Patienten und Kliniker berichteten häufiger Shared Decision Making in der Interventionsgruppe (p<0,05), aber auch 55 % der Standardgruppe berichteten SDM – Feasibility Mixed, da Rekrutierungsziele nicht erreicht wurden.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43229061",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Twimukye A et al.",
+  "pubdate": "05.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12889-026-29746-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Uganda; Erkenntnisse zu Desinformation, Vertrauen und lokaler Sprachbedarf gelten länderübergreifend",
+  "title": "Digitale und Medienkompetenz gegen Desinformation in Mutter-Kind- und HIV-Versorgung – Uganda Pandemieerfahrungen",
+  "sum": "Qualitative Querschnittsstudie (März–Juli 2025, Rückblick auf 2020–2022): 136 Personen (28 tiefe Interviews mit Frauen mit HIV, 14 Fokusgruppen mit 84 HIV-negativen Gemeindeangehörigen, 24 Schlüsselinformanten-Interviews) zu Strategien digitaler und Medienkompetenz für verlässliche Gesundheitskommunikation bei Pandemien.",
+  "result": "Sechs Themen: Zugang zu Mutter-Kind- und HIV-Information; Verstehen und Evaluieren von Gesundheitsinformation; digitale Medien als Kommunikations- und Versorgungskontinuitäts-Tool; Barrieren beim Zugang, Verstehen und Nutzen; soziale/kontextuelle Einflüsse; Empfehlungen. Misinformation, Kulturelle Überzeugungen, begrenzte digitale Ressourcen beeinflussten COVID-19-Verständnis und Inanspruchnahme; Panelmitglieder empfahlen Stärkung digitaler/Medienkompetenz, lokale Sprachen, konsistente Botschaften, integrierte Kommunikationsansätze.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43227311",
+  "journal": "JMIR Med Inform",
+  "year": "2026",
+  "author": "Wang Z et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2196/102327",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Handlungsorientierungsproblem unabhängig vom Gesundheitssystem",
+  "title": "Generative KI-Patientenmaterialien zu Hypertonie und Diabetes: Verständlichkeit hoch, Handlungsorientierung niedrig",
+  "sum": "Cross-sektional: 16 generative KI-Plattformen beantworteten 80 leitliniengestützte Fragen zu Hypertonie und Diabetes (1.280 Responses), bewertet durch blinde Rater auf Verständlichkeit (PEMAT-P-U), Handlungsorientierung (PEMAT-P-A), Qualität (EQIP-36, GQS) und Lesbarkeit.",
+  "result": "Mediane Verständlichkeit 75,0, Handlungsorientierung 20,0. Plattformunterschiede signifikant für PEMAT-P-U, PEMAT-P-A, EQIP-36 (alle Holm-adjustiert p<0,001); 49 von 120 Handlungsorientierungs- und 80 von 120 EQIP-36-Paarvergleiche blieben signifikant. Netzwerk-Analyse zeigte positive Assoziationen EQIP-36 mit Wortanzahl (0,457) und Handlungsorientierung (0,435).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43138660",
+  "journal": "J Radiol Prot",
+  "year": "2026",
+  "author": "Abacioglu F et al.",
+  "pubdate": "24.12.2026",
+  "added": "04.12.2026",
+  "doi": "10.1088/1361-6498/aeca54",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, internationale Expertise zu Risikokommunikation; Format unabhängig von Versorgungssystem",
+  "title": "Serious Game für Risikokommunikation: Spieler erkennen wissenschaftliche Unsicherheit statt bloße Information zu erhalten",
+  "sum": "Interdisziplinäre Entwicklungsprozess-Analyse: Talk Science, ein Serious Game, versetzt Spieler in die Rolle von Wissenschaftskommunikatoren zu Radiofrequenz-Elektromagnetfeldern und Gesundheit, um Dilemmata zwischen Transparenz und Sicherheitserwartungen erlebbar zu machen; systematische Lektionen aus Entwicklung, iterativem Prototyping und qualitativem Playtesting.",
+  "result": "Praktische Lektionen: Frühe Rollenklärung, Projektmanagement, anhaltende Bürgerbeteiligung, systematische Zielgruppenanalyse, iteratives Prototyping, qualitatives Playtesting, Ausrichtung Lernziele–Spielmechanik erforderlich; Vorsicht vor oberflächlicher Gamifikation. Talk Science zeigt: Serious Games unterstützen Reflexion über wissenschaftliche Unsicherheit wenn Mechaniken Spieler Kommunikations-Kompromisse erfahren lassen, nicht nur informieren; neue Formate sollten erprobt werden.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "42909494",
+  "journal": "Phys Ther",
+  "year": "2026",
+  "author": "Lahousse A et al.",
+  "pubdate": "03.12.2026",
+  "added": "23.10.2026",
+  "doi": "10.1093/ptj/pzag120",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Belgien, europäische Versorgungsstruktur mit Physiotherapie-Integration",
+  "title": "Schmerzwissenschaftliche Schulung mit gestufter Aktivität reduziert Schmerzen nach Brustkrebs",
+  "sum": "Multicenter-RCT mit Brustkrebs-Überlebenden mit persistenten Schmerzen zur Wirksamkeit von Schmerzwissenschaft-Unterricht (1 Sitzung) plus 5 verhaltensgestützte Gradualaktivitäts-Sitzungen versus Standardversorgung mit Informationsblatt auf Schmerzintensität und Alltagsfunktion (primär).",
+  "result": "Protokollstudie ohne Ergebnisse publiziert; Design: 200 Frauen, Messung über 2 Jahre (Baseline, Post-Intervention, 3/12/24 Monate); primär Brief Pain Inventory, sekundär Lebensqualität und quantitative sensorische Testung – Studie positioniert Schmerzwissenschaft-Unterricht und Physical Therapy als nicht-pharmakologische, skalierbare Option.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43241134",
   "journal": "BMJ Open Qual",
   "year": "2026",
