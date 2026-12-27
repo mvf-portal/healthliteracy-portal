@@ -1,7 +1,7 @@
 # Gesundheitskompetenz · Rechercheportal
 
-Ein Rechercheportal zum Themenfeld **Gesundheitskompetenz**: 75 Datenbanken in 10 Rubriken,
-davon 36 mit Live-Suche, dazu eine täglich aus PubMed kuratierte Studienauswahl mit
+Ein Rechercheportal zum Themenfeld **Gesundheitskompetenz**: 85 Datenbanken in 11 Rubriken,
+davon 42 mit Live-Suche, dazu eine täglich aus PubMed kuratierte Studienauswahl mit
 deutschen Zusammenfassungen.
 
 Ein Angebot von **Monitor Versorgungsforschung** (eRelation AG – Content in Health, Bonn).
@@ -13,15 +13,15 @@ https://healthliteracy.m-vf.de/
 Ein Suchbegriff, eingegeben an einer Stelle, stellt sämtliche Datenbankkacheln darauf ein;
 ein Klick führt direkt in die Trefferliste der jeweiligen Datenbank. Deutsche Fachbegriffe
 werden für internationale Datenbanken automatisch in den Ausdruck übersetzt, unter dem sie
-dort indexiert sind (161 Begriffe).
+dort indexiert sind (165 Begriffe).
 
 | | |
 |---|---|
-| Datenbanken | 75 in 10 Rubriken |
-| Live-Suche | 36 |
-| Portal (feste URL) | 32 |
+| Datenbanken | 85 in 11 Rubriken |
+| Live-Suche | 42 |
+| Portal (feste URL) | 36 |
 | Lizenz nötig | 7 |
-| Suchglossar | 161 Begriffe |
+| Suchglossar | 165 Begriffe |
 | Studienauswahl | täglich 6 Uhr aus PubMed, KI-kuratiert |
 
 ## Aufbau
