@@ -2225,9 +2225,9 @@
            Wortlaut vom Herausgeber festgelegt (24.10.2026); er muss gleich
            lauten wie auf „Über die Knowledge-Hubs" und „Themen & Quellen". -->
       <div class="studies-ki"><span class="ki-pille">Von KI ausgewählt und zusammengefasst</span></div>
-      <div class="studies-claim">Gesundheitskompetenz — mit Bezug zu Deutschland ausgewählt</div>
+      <div class="studies-claim">Gesundheitskompetenz, mit Bezug zu Deutschland ausgewählt</div>
       <div class="studies-status" id="studiesStatus" hidden></div>
-      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues — an Wochenenden häufig —, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Arbeiten zu Gesundheitskompetenz, verständlicher Gesundheitsinformation und Patientenbeteiligung. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Vorrang haben Arbeiten aus vergleichbaren Gesundheitssystemen und solche, die eine Maßnahme in der Versorgung untersuchen — nicht die reine Instrumentenentwicklung.</div>
+      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues, an Wochenenden häufig, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Arbeiten zu Gesundheitskompetenz, verständlicher Gesundheitsinformation und Patientenbeteiligung. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Vorrang haben Arbeiten aus vergleichbaren Gesundheitssystemen und solche, die eine Maßnahme in der Versorgung untersuchen, nicht die reine Instrumentenentwicklung.</div>
       <div class="studies-sub">Datenbank: <b>PubMed</b>, nach Datum sortiert · jede Studie mit deutscher Zusammenfassung · Zuletzt aktualisiert: <b id="snapDate">Momentaufnahme</b></div>
       <div class="dl-row">
         <span class="dl-label">Download:</span>
@@ -2286,7 +2286,7 @@
          Double-Opt-in und Einwilligung verwaltet werden. -->
     <div class="nl">
       <div class="nl-title">Studien-Newsletter</div>
-      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail — mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
+      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail, mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
       <a class="nl-btn" id="nlLink" href="newsletter.html">Newsletter abonnieren</a>
       <span class="nl-host">Kostenfrei, mit Bestätigung per E-Mail, jederzeit kündbar.</span>
     </div>
@@ -2330,7 +2330,7 @@ const CATS = [
    hinweis:"Diese Quellen führen zu Instrumenten und Materialien, nicht zu Studien: Entscheidungshilfen, Bewertungsraster, Schulungsprogramme. Wer wissen will, ob es zu einer Frage schon eine geprüfte Entscheidungshilfe gibt, sucht hier zuerst."},
   {id:"policy", h:338, num:"06", name:"Institutionen & Gesundheitspolitik (international)"},
   {id:"bildung", h:300, num:"07", name:"Bildung, Kommunikation & Bevölkerungsdaten",
-   hinweis:"Gesundheitskompetenz wird nicht nur medizinisch beforscht. Bildungsforschung, Psychologie, Soziologie und Kommunikationswissenschaft publizieren in eigenen Datenbanken — wer nur in PubMed sucht, übersieht einen erheblichen Teil des Feldes."},
+   hinweis:"Gesundheitskompetenz wird nicht nur medizinisch beforscht. Bildungsforschung, Psychologie, Soziologie und Kommunikationswissenschaft publizieren in eigenen Datenbanken, wer nur in PubMed sucht, übersieht einen erheblichen Teil des Feldes."},
   {id:"zahn", h:172, num:"08", name:"Zahnärztliche Versorgung bei Behinderung",
    hinweis:"Der Zugang zur zahnärztlichen Behandlung ist für Menschen mit Behinderung eine Frage von Barrieren, Verständigung und Begleitung, nicht von Zahnmedizin. Diese Quellen führen zu den Konzepten, den Leistungsansprüchen und zur Sicht der Betroffenen."},
   {id:"openaccess", h:150, num:"09", name:"Open Access & Discovery"},
@@ -2343,17 +2343,17 @@ const CATS = [
 // === DB-BLOCK-START (themenspezifisch) ===
 const DB = [
   // 01 — Deutschsprachig: Gesundheitskompetenz
-  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung — durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=hl-hub&utm_medium=referral&utm_campaign=healthliteracy-portal", b:0},
-  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
+  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung, durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=hl-hub&utm_medium=referral&utm_campaign=healthliteracy-portal", b:0},
+  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
   {c:"deutsch", n:"German Medical Science (GMS)", de:1, d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED).", t:"portal", u:"https://www.egms.de/"},
   {c:"deutsch", n:"Nationaler Aktionsplan Gesundheitskompetenz", de:1, d:"Der deutsche Referenzrahmen: Strategiepapiere, Empfehlungen und Umsetzungsberichte.", t:"portal", u:"https://www.nap-gesundheitskompetenz.de/"},
   {c:"deutsch", n:"Deutsches Netzwerk Gesundheitskompetenz (DNGK)", de:1, d:"Fachnetzwerk mit Leitlinien zu guter Gesundheitsinformation und Praxisbeispielen.", t:"live", u:"https://dngk.de/?s=%s"},
-  {c:"deutsch", n:"gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte, allgemeinverständliche Gesundheitsinformation des IQWiG — das Vorbild für gute Patienteninformation in Deutschland.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte, allgemeinverständliche Gesundheitsinformation des IQWiG, das Vorbild für gute Patienteninformation in Deutschland.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
   {c:"deutsch", n:"gesund.bund.de", de:1, d:"Nationales Gesundheitsportal des Bundesministeriums für Gesundheit.", t:"portal", u:"https://gesund.bund.de/"},
   {c:"deutsch", n:"Stiftung Gesundheitswissen", de:1, d:"Unabhängige Stiftung für verständliche Gesundheitsinformation, mit eigener Forschung zur Gesundheitskompetenz.", t:"portal", u:"https://www.stiftung-gesundheitswissen.de/"},
-  {c:"deutsch", n:"BZgA — Leitbegriffe der Gesundheitsförderung", de:1, d:"Das Standardnachschlagewerk der Prävention und Gesundheitsförderung im deutschsprachigen Raum.", t:"portal", u:"https://leitbegriffe.bzga.de/"},
+  {c:"deutsch", n:"BZgA, Leitbegriffe der Gesundheitsförderung", de:1, d:"Das Standardnachschlagewerk der Prävention und Gesundheitsförderung im deutschsprachigen Raum.", t:"portal", u:"https://leitbegriffe.bzga.de/"},
   {c:"deutsch", n:"BZgA", de:1, d:"Bundeszentrale für gesundheitliche Aufklärung: Kampagnen, Materialien, Evaluationen.", t:"live", u:"https://www.bzga.de/suche/?tx_solr%5Bq%5D=%s"},
-  {c:"deutsch", n:"AWMF — Patientenleitlinien", de:1, d:"Laienverständliche Fassungen der medizinischen Leitlinien.", t:"portal", u:"https://register.awmf.org/de/leitlinien/patientenleitlinien"},
+  {c:"deutsch", n:"AWMF, Patientenleitlinien", de:1, d:"Laienverständliche Fassungen der medizinischen Leitlinien.", t:"portal", u:"https://register.awmf.org/de/leitlinien/patientenleitlinien"},
   {c:"deutsch", n:"Robert Koch-Institut (RKI)", de:1, d:"Bevölkerungsdaten zur Gesundheitskompetenz aus GEDA und dem Journal of Health Monitoring.", t:"portal", u:"https://www.rki.de/"},
   {c:"deutsch", n:"Medizinischer Dienst Bund", de:1, d:"Begutachtung und Verbraucherinformation, darunter Patientenrechte und Behandlungsfehler.", t:"portal", u:"https://md-bund.de/"},
   {c:"deutsch", n:"Patientenbeauftragter der Bundesregierung", de:1, d:"Patientenrechte, Beteiligung und Beschwerdewege auf Bundesebene.", t:"live", u:"https://www.patientenbeauftragter.de/?s=%s"},
@@ -2361,7 +2361,7 @@ const DB = [
   {c:"deutsch", n:"Cochrane Deutschland", de:1, d:"Evidenzbasierte Medizin auf Deutsch, mit allgemeinverständlichen Zusammenfassungen.", t:"portal", u:"https://www.cochrane.de/"},
   {c:"deutsch", n:"Gesundheitsziele.de", de:1, d:"Kooperationsverbund mit einem eigenen Gesundheitsziel zur Gesundheitskompetenz.", t:"portal", u:"https://gesundheitsziele.de/"},
   {c:"deutsch", n:"Patienten-Universität (MHH)", de:1, d:"Lehrangebot der Medizinischen Hochschule Hannover zur Stärkung der Gesundheitskompetenz.", t:"portal", u:"https://www.patienten-universitaet.de/"},
-  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland – Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland. Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
 
   // 02 — Bibliografische Datenbanken (international)
   {c:"biblio", n:"PubMed / MEDLINE", d:"Die zentrale biomedizinische Datenbank der US-Nationalbibliothek (NLM). >37 Mio. Nachweise.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s", b:1},
@@ -2374,70 +2374,70 @@ const DB = [
   {c:"biblio", n:"APA PsycInfo", d:"Psychologie, psychische Gesundheit & Verhaltenswissenschaften.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
 
   // 03 — Gesundheitskompetenz messen & vermitteln
-  {c:"literacy", n:"Health Literacy Tool Shed", d:"Verzeichnis validierter Messinstrumente der Gesundheitskompetenz mit Gütekriterien — wer ein Instrument sucht, beginnt hier.", t:"portal", u:"https://healthliteracy.bu.edu/"},
+  {c:"literacy", n:"Health Literacy Tool Shed", d:"Verzeichnis validierter Messinstrumente der Gesundheitskompetenz mit Gütekriterien, wer ein Instrument sucht, beginnt hier.", t:"portal", u:"https://healthliteracy.bu.edu/"},
   {c:"literacy", n:"M-POHL / HLS19", d:"WHO-Netzwerk mit der europäischen Vergleichserhebung zur Gesundheitskompetenz; Deutschland ist beteiligt.", t:"portal", u:"https://m-pohl.net/"},
   {c:"literacy", n:"Health Literacy Research and Practice", d:"Fachzeitschrift ausschließlich für Gesundheitskompetenz, frei zugänglich.", t:"portal", u:"https://journals.healio.com/journal/hlrp"},
-  {c:"literacy", n:"ODPHP — Health Literacy", d:"US-Rahmenwerk mit Healthy People 2030 und Leitfäden für verständliche Information.", t:"live", u:"https://odphp.health.gov/search?query=%s"},
-  {c:"literacy", n:"CDC — Clear Communication Index", d:"Bewertungsraster der US-Gesundheitsbehörde für verständliche Gesundheitsbotschaften.", t:"portal", u:"https://www.cdc.gov/ccindex/"},
-  {c:"literacy", n:"AHRQ — Health Literacy", d:"Universal Precautions Toolkit und erprobte Instrumente für die Praxis.", t:"portal", u:"https://www.ahrq.gov/health-literacy/"},
-  {c:"literacy", n:"IHI — Institute for Healthcare Improvement", d:"Verbesserungsmethodik, darunter Teach-Back und patientenzentrierte Kommunikation.", t:"live", u:"https://www.ihi.org/search?k=%s"},
+  {c:"literacy", n:"ODPHP, Health Literacy", d:"US-Rahmenwerk mit Healthy People 2030 und Leitfäden für verständliche Information.", t:"live", u:"https://odphp.health.gov/search?query=%s"},
+  {c:"literacy", n:"CDC, Clear Communication Index", d:"Bewertungsraster der US-Gesundheitsbehörde für verständliche Gesundheitsbotschaften.", t:"portal", u:"https://www.cdc.gov/ccindex/"},
+  {c:"literacy", n:"AHRQ, Health Literacy", d:"Universal Precautions Toolkit und erprobte Instrumente für die Praxis.", t:"portal", u:"https://www.ahrq.gov/health-literacy/"},
+  {c:"literacy", n:"IHI, Institute for Healthcare Improvement", d:"Verbesserungsmethodik, darunter Teach-Back und patientenzentrierte Kommunikation.", t:"live", u:"https://www.ihi.org/search?k=%s"},
   {c:"literacy", n:"Plain Language Association International", d:"Fachverband für verständliche Sprache mit Standards und Schulungen.", t:"live", u:"https://plainlanguagenetwork.org/?s=%s"},
 
   // 04 — Systematische Reviews & Evidenzsynthesen
-  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien — Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien, Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"evidenz", n:"Epistemonikos", d:"Datenbank systematischer Reviews und ihrer eingeschlossenen Studien.", t:"live", u:"https://www.epistemonikos.org/en/search?q=%s"},
   {c:"evidenz", n:"Trip Database", d:"Klinische Suchmaschine für evidenzbasierte Antworten & Leitlinien.", t:"live", u:"https://www.tripdatabase.com/search?criteria=%s"},
   {c:"evidenz", n:"PROSPERO", d:"Internationales Register geplanter systematischer Reviews (CRD, York).", t:"portal", u:"https://www.crd.york.ac.uk/prospero/"},
   {c:"evidenz", n:"JBI EBP Database", d:"Evidenzsynthesen des Joanna Briggs Institute.", t:"portal", u:"https://jbi.global/ebp"},
 
   // 05 — Entscheidungshilfen & Patientenbeteiligung
-  {c:"entscheidung", n:"Ottawa Patient Decision Aids", d:"Das A-Z-Verzeichnis der Entscheidungshilfen samt Bewertungsrahmen — der Referenzbestand des Feldes.", t:"portal", u:"https://decisionaid.ohri.ca/AZlist.html"},
+  {c:"entscheidung", n:"Ottawa Patient Decision Aids", d:"Das A-Z-Verzeichnis der Entscheidungshilfen samt Bewertungsrahmen, der Referenzbestand des Feldes.", t:"portal", u:"https://decisionaid.ohri.ca/AZlist.html"},
   {c:"entscheidung", n:"IPDAS Collaboration", d:"Internationale Qualitätsstandards für Entscheidungshilfen.", t:"portal", u:"https://www.ipdas.ohri.ca/"},
   {c:"entscheidung", n:"DISCERN", d:"Bewertungsinstrument für die Qualität schriftlicher Gesundheitsinformation.", t:"portal", u:"http://www.discern.org.uk/"},
-  {c:"entscheidung", n:"Cochrane — Plain Language Summaries", d:"Allgemeinverständliche Zusammenfassungen aller Cochrane-Reviews.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"entscheidung", n:"Cochrane, Plain Language Summaries", d:"Allgemeinverständliche Zusammenfassungen aller Cochrane-Reviews.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"entscheidung", n:"SHARE Approach (AHRQ)", d:"Schulungsprogramm zur gemeinsamen Entscheidungsfindung in der Sprechstunde.", t:"portal", u:"https://www.ahrq.gov/health-literacy/professional-training/shared-decision/index.html"},
-  {c:"entscheidung", n:"NICE — Shared Decision Making", d:"Britische Leitlinie und Werkzeuge zur gemeinsamen Entscheidungsfindung.", t:"live", u:"https://www.nice.org.uk/search?q=%s"},
+  {c:"entscheidung", n:"NICE, Shared Decision Making", d:"Britische Leitlinie und Werkzeuge zur gemeinsamen Entscheidungsfindung.", t:"live", u:"https://www.nice.org.uk/search?q=%s"},
   {c:"entscheidung", n:"Gemeinsamer Bundesausschuss (G-BA)", de:1, d:"Beschlüsse zu Patienteninformation, Beteiligung und Aufklärungsmaterialien.", t:"live", u:"https://www.g-ba.de/sys/suche/?suchbegriff=%s"},
   {c:"entscheidung", n:"IQWiG", de:1, d:"Nutzenbewertung und die Methodik allgemeinverständlicher Gesundheitsinformation.", t:"portal", u:"https://www.iqwig.de/"},
 
   // 06 — Institutionen & Gesundheitspolitik (international)
-  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO — Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
+  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO, Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
 
   // 07 — Bildung, Kommunikation & Bevölkerungsdaten
-  {c:"bildung", n:"ERIC", d:"Bildungsforschungsdatenbank — Gesundheitsbildung wird überwiegend hier publiziert, nicht in PubMed.", t:"portal", u:"https://eric.ed.gov/"},
+  {c:"bildung", n:"ERIC", d:"Bildungsforschungsdatenbank, Gesundheitsbildung wird überwiegend hier publiziert, nicht in PubMed.", t:"portal", u:"https://eric.ed.gov/"},
   {c:"bildung", n:"PSYNDEX", de:1, d:"Deutschsprachige Psychologieliteratur, darunter Gesundheitsverhalten und Kommunikation.", t:"portal", u:"https://www.psyndex.de/"},
-  {c:"bildung", n:"OECD PIAAC", d:"Internationale Erhebung der Grundkompetenzen Erwachsener — die Basis, auf der Gesundheitskompetenz aufsetzt.", t:"portal", u:"https://www.oecd.org/skills/piaac/"},
-  {c:"bildung", n:"Eurostat — Gesundheitsbefragung", d:"Europäische Gesundheitsbefragung (EHIS) mit Bildungs- und Zugangsindikatoren.", t:"live", u:"https://ec.europa.eu/eurostat/search?text=%s"},
-  {c:"bildung", n:"WHO — Health Promotion", d:"Rahmenwerke der WHO zu Gesundheitsförderung und Gesundheitskompetenz.", t:"live", u:"https://www.who.int/home/search-results?indexCatalogue=genericsearchindex1&searchQuery=%s"},
+  {c:"bildung", n:"OECD PIAAC", d:"Internationale Erhebung der Grundkompetenzen Erwachsener, die Basis, auf der Gesundheitskompetenz aufsetzt.", t:"portal", u:"https://www.oecd.org/skills/piaac/"},
+  {c:"bildung", n:"Eurostat, Gesundheitsbefragung", d:"Europäische Gesundheitsbefragung (EHIS) mit Bildungs- und Zugangsindikatoren.", t:"live", u:"https://ec.europa.eu/eurostat/search?text=%s"},
+  {c:"bildung", n:"WHO, Health Promotion", d:"Rahmenwerke der WHO zu Gesundheitsförderung und Gesundheitskompetenz.", t:"live", u:"https://www.who.int/home/search-results?indexCatalogue=genericsearchindex1&searchQuery=%s"},
   {c:"bildung", n:"Campbell Collaboration", d:"Systematische Übersichten aus Sozial- und Bildungsforschung, oft zu Aufklärungsprogrammen.", t:"live", u:"https://www.campbellcollaboration.org/?s=%s"},
-  {c:"bildung", n:"SocINDEX", d:"Soziologische Fachdatenbank (EBSCO) — soziale Ungleichheit im Zugang zu Gesundheitswissen.", t:"lic", u:"https://www.ebsco.com/products/research-databases/socindex"},
+  {c:"bildung", n:"SocINDEX", d:"Soziologische Fachdatenbank (EBSCO): soziale Ungleichheit im Zugang zu Gesundheitswissen.", t:"lic", u:"https://www.ebsco.com/products/research-databases/socindex"},
   {c:"bildung", n:"Communication Source", d:"Kommunikationswissenschaftliche Datenbank (EBSCO) mit Risiko- und Gesundheitskommunikation.", t:"lic", u:"https://www.ebsco.com/products/research-databases/communication-source"},
 
   // 08 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
-  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine — >400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
+  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine, mehr als 400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
   {c:"openaccess", n:"CORE", d:"Weltweit größte Sammlung offener Volltexte aus Repositorien.", t:"live", u:"https://core.ac.uk/search?q=%s"},
-  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals — qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
+  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals, qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
   {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten und Software.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
   // 09 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
-  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
+  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
-  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform — Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
+  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform, Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
-  {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
+  {c:"register", n:"OSF", d:"Open Science Framework, Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
 
   // 10 — Volltext beschaffen
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
-  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
+  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
-  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken — Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
-  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt — Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
+  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken. Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
+  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt. Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
   // Zahnärztliche Versorgung bei Behinderung
   {c:"zahn", n:"Bundeszahnärztekammer (BZÄK)", de:1, d:"Berufsvertretung der Zahnärzteschaft: Konzept „Mundgesundheit trotz Handicap und hohem Alter“, Stellungnahmen, Statistisches Jahrbuch.", t:"portal", u:"https://www.bzaek.de/"},
   {c:"zahn", n:"Kassenzahnärztliche Bundesvereinigung (KZBV)", de:1, d:"Vertragszahnärztliche Versorgung: Jahrbuch mit Abrechnungsdaten, die aufsuchende Betreuung in Pflegeheimen, Verträge nach § 119b SGB V.", t:"live", u:"https://www.kzbv.de/?s=%s"},
@@ -2446,7 +2446,7 @@ const DB = [
   {c:"zahn", n:"AWMF-Leitlinienregister", de:1, d:"Darunter die Leitlinien zur zahnmedizinischen Betreuung von Pflegebedürftigen und Menschen mit Behinderung sowie zur Kariesprophylaxe mit Fluoriden.", t:"portal", u:"https://register.awmf.org/de/suche"},
   {c:"zahn", n:"Gemeinsamer Bundesausschuss (G-BA)", de:1, d:"Beschlüsse zur zahnärztlichen Versorgung: Individualprophylaxe, Früherkennung bei Kleinkindern, zusätzliche Leistungen für Pflegebedürftige und Menschen mit Behinderung.", t:"live", u:"https://www.g-ba.de/sys/suche/?suchbegriff=%s"},
   {c:"zahn", n:"Cochrane Oral Health", d:"Die Review-Gruppe des Fachs: systematische Übersichten zu Kariesprophylaxe, Fluoriden, Parodontitis und Mundpflege.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
-  {c:"zahn", n:"WHO – Oral health", d:"Globaler Statusbericht zur Mundgesundheit, Länderprofile und die Resolution zur Mundgesundheit als Teil der Grundversorgung.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
+  {c:"zahn", n:"WHO, Oral health", d:"Globaler Statusbericht zur Mundgesundheit, Länderprofile und die Resolution zur Mundgesundheit als Teil der Grundversorgung.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2684,7 +2684,7 @@ CATS.forEach(cat=>{
     a.innerHTML =
       '<div class="card-top"><span class="card-name">'+x.n+'</span><span class="card-kennz">'+badge+
     (x.b===1 ? '<span class="boolmark ja" title="Geprüft: wertet AND, OR und NOT aus">AND/OR ✓</span>'
-     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus – sie werden als Wörter mitgesucht">AND/OR ✗</span>'
+     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus, sie werden als Wörter mitgesucht">AND/OR ✗</span>'
      : '')+'</span></div>'+
       '<div class="card-desc">'+x.d+'</div>'+
       '<div class="card-foot">'+foot+'</div>';
@@ -2738,7 +2738,7 @@ document.getElementById('snapDate').textContent = SNAP_DATE;
   if(stunden !== null && stunden > 30){
     const tage = Math.floor(stunden / 24);
     el.dataset.art = 'ausfall';
-    el.textContent = 'Die automatische Aktualisierung ist ausgefallen — die Liste '
+    el.textContent = 'Die automatische Aktualisierung ist ausgefallen, die Liste '
       + 'stammt vom ' + SNAP_DATE.replace(/,.*/, '') + (tage >= 1 ? ' (vor ' + tage + ' Tag' + (tage>1?'en':'') + ')' : '')
       + '. Ursache ist eine technische Störung, nicht fehlende Studien.';
     el.hidden = false;
@@ -3216,7 +3216,7 @@ function ladeArchiv(){
       const aktuell = new Set(STUDIES.map(s=>s.pmid));
       const aeltere = alle.filter(e=>!aktuell.has(e.pmid));
       if(!aeltere.length){
-        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse — '
+        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse. '
           + 'das Archiv füllt sich mit jeder Aktualisierung.</p>';
         return;
       }
@@ -4394,7 +4394,7 @@ function mtZeichnen(){
     metaListeEl.innerHTML = fertig
       ? '<p class="meta-leer">Keine der abgefragten Datenbanken hat zu <b>'
         + htmlEsc(mtBegriff) + '</b> einen Treffer geliefert. Die Kacheln unten '
-        + 'führen zu den übrigen Datenbanken — dort kann es anders aussehen.</p>'
+        + 'führen zu den übrigen Datenbanken, dort kann es anders aussehen.</p>'
       : '<p class="meta-leer">Die Datenbanken werden abgefragt …</p>';
   } else {
     metaListeEl.innerHTML = liste.map(function(t){
@@ -4436,13 +4436,13 @@ function mtZeichnen(){
   const dubletten = MT_QUELLEN.reduce(function(n, q){
     const s = mtStand[q.id]; return n + ((s && s.anzahl) || 0); }, 0) - mtListe.length;
   metaSubEl.innerHTML = '<b>&bdquo;' + htmlEsc(mtRoh) + '&ldquo;</b> in '
-    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht — <b>' + mtListe.length
+    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht, <b>' + mtListe.length
     + '</b> Fundstellen' + (dubletten > 0 ? ', ' + dubletten + ' Dublette'
         + (dubletten === 1 ? '' : 'n') + ' zusammengelegt' : '') + '.'
     + (mtArt !== 'alle' ? ' Angezeigt werden <b>' + alle.length + '</b> davon '
         + 'mit der Art <b>' + htmlEsc(mtArt) + '</b>.' : '')
     + (mtBegriff !== mtRoh ? ' Gesucht wurde als <b>' + htmlEsc(mtBegriff)
-        + '</b> — internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
+        + '</b>: internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
 
   mtZeichneBlaetter(blaetter, alle.length);
 
@@ -4680,7 +4680,7 @@ function mtDateiname(endung){
 
 function mtKopfzeile(){
   return 'Suchbegriff: ' + mtRoh + (mtBegriff !== mtRoh ? ' (gesucht als: ' + mtBegriff + ')' : '')
-    + ' — Abfrage vom ' + new Date().toLocaleDateString('de-DE')
+    + ', Abfrage vom ' + new Date().toLocaleDateString('de-DE')
     + ', ' + mtListe.length + ' Fundstellen';
 }
 
@@ -4889,7 +4889,7 @@ metaBlaetterEl.addEventListener('click', function(e){
 input.addEventListener('input', function(){ goMetaBtn.disabled = !input.value.trim(); });
 
 metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
-  + 'Zugriff auf ihre Inhalte erlauben — derzeit <b>' + MT_QUELLEN.length
+  + 'Zugriff auf ihre Inhalte erlauben, derzeit <b>' + MT_QUELLEN.length
   + '</b> der <b>' + DB.length + '</b> eingebundenen. Die übrigen, darunter '
   + 'Cochrane, LIVIVO und das DRKS, halten ihre Inhalte für eine solche Abfrage '
   + 'verschlossen; sie sind über die Kacheln unter dieser Liste zu öffnen, der '
@@ -4900,11 +4900,11 @@ metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
   + 'weiter vorn eine Arbeit in mehreren Listen steht, desto weiter oben steht '
   + 'sie hier. Studienregister, Preprints und Repositorien beantworten eine '
   + 'andere Frage als eine Literaturdatenbank und stehen deshalb etwas weiter '
-  + 'unten — der Filter <b>Art</b> holt sie nach vorn.'
+  + 'unten. Der Filter <b>Art</b> holt sie nach vorn.'
   + '<br>Wo ein Verweis <b>Volltext</b> steht, gibt es eine legale frei '
   + 'zugängliche Fassung; nachgeschlagen wird sie über Unpaywall.'
   + '<br>Titel und Zusammenfassungen stehen in der Sprache, in der die Arbeit '
-  + 'erschienen ist — meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
+  + 'erschienen ist, meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
   + 'Dort lässt sich die gesamte Seite mit einem Rechtsklick → <b>„Auf Deutsch '
   + 'übersetzen“</b> ins Deutsche bringen, auch die Zusammenfassungen.';
 
