@@ -1,5 +1,119 @@
 [
  {
+  "pmid": "43250034",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Sathe SS et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1371/journal.pone.0347001",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; Befunde zu Barrierefreiheit und Usability gelten universell, Plattformen und Inhaltsquellen sind aber länder- und sprachabhängig",
+  "title": "Barrieren beim Suchen von Gesundheitsinformation für Menschen mit Behinderungen",
+  "sum": "Qualitative Studie mit 10 behinderten Personen, die beim Online-Suchen nach COVID-19-Informationen laut dachten; Forscher analysierten Hürden beim Zugang und der Nutzbarkeit von Webinhalten.",
+  "result": "Drei Kernthemen identifiziert: (1) Zugänglichkeit/Usability – Menschen mit ADHS berichteten ablenkende Seitenlayouts, körperlich Behinderte beschrieben Ermüdung beim Navigieren; (2) Informationsquellen – KI-generierte Inhalte wurden von neun von zehn Teilnehmenden nicht vertraut; vertrauenswürdig waren Krankenhaus-, Behörden- und Fachzeitschriften-Seiten; (3) emotionale Faktoren – Information kann für Menschen mit verschiedenen Behinderungen anstrengend, ablenkend oder schwer zu handhaben sein. Keine Zahlen, aber klar benannte Barrieren und Empfehlung zur Partizipation von Menschen mit Behinderungen beim Webdesign.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249819",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhu T et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2027070",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "China; die Frage nach verständlicher Informationsgestaltung ist systemunabhängig, aber konkrete Zahlen sind an Messenskalen gebunden",
+  "title": "Verständliche Informationsgestaltung fördert Selbstmanagement bei Hypertonie-Patienten",
+  "sum": "Randomisierte Studie untersuchte an 105 chinesischen Hypertonikern, ob die Rahmung von Gesundheitsbotschaften (Gewinn vs. Verlust fokussiert) das Selbstmanagement-Verhalten stärker beeinflusst als neutrale Information.",
+  "result": "Nach 12 Wochen zeigten Verlust-Framing-Videos die größten Effekte: Selbstmanagement-Scores 11,66 Punkte höher als Kontrolle (95%-KI 6,35–16,97; p<0,001), Blutdrucksenkung systolisch −6,66 mmHg (95%-KI −8,58 bis −4,73). Auch Gain-Framing war wirksam (6,09 Punkte), aber schwächer. Die Studie zeigt, dass Formulierung und emotionale Rahmung von Gesundheitsmitteilungen konkrete Verhaltensänderungen bewirken können.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43248145",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "An W et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1942732",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "China; Modell adressiert Beteiligung in Ländern mit begrenztem Zugang zu Gesundheitsressourcen",
+  "title": "Digitale Beteiligung verbessert Selbstmanagement bei HIV-Patienten in Ressourcen-armen Regionen",
+  "sum": "Randomisierte Studie mit 98 Yi-Minderheits-Patienten mit HIV/AIDS in China, die eine 9-wöchige WeChat-basierte Hybrid-Intervention (digitale Lernmodule + Peer-Unterstützung) mit Standardversorgung verglichen.",
+  "result": "Nach 3 Monaten Intervention: Patient-Aktivierung +9,54 Punkte (95%-KI 7,88–11,20; p<0,001), Selbstmanagement +8,26 Punkte (95%-KI 7,31–9,22; p<0,001), Depression −1,30 Punkte (95%-KI −2,16 bis −0,45; p=0,003). Effekte waren deutlich und persistent. CD4-Zellverlauf und Viruslast unterschieden sich nicht signifikant zwischen Gruppen, deuten aber auf stabilisierung hin.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43245164",
+  "journal": "Medicine (Baltimore)",
+  "year": "2026",
+  "author": "Chang BJ et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1097/MD.0000000000052071",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Taiwan, vergleichbare medizinische Ausbildungsstruktur mit deutschsprachigen Ländern; Frage nach Format-Äquivalenz ist systemabhängig",
+  "title": "Klassenzimmer oder E-Book: Effekt verschiedener Lehrformate auf Ärzte-Kompetenz in Gesundheitskommunikation",
+  "sum": "Quasi-experimentelle Studie an 2 taiwanischen Lehrkrankenhäusern mit jeweils ~80 Medizinstudieren im 5. Jahr; Vergleich von Präsenzunterricht (2019–2020), E-Book-basiertes Lernen (2021–2022) und Kontrollgruppe (kein Training) in einem Curriculum zur Gesundheitskompetenz-Ausbildung von Ärzten.",
+  "result": "Beide Interventionsgruppen zeigten signifikante Verbesserungen in Wissen, Einstellung und Handlungssicherheit gegenüber Kontrolle (alle p<0,001). Zwischen Präsenz- und E-Book-Format kein signifikanter Unterschied für Wissen (p=0,713), Einstellung (p=0,828) oder Handlungssicherheit (p=0,654); numerische Unterschiede waren klein und nicht konsistent. Befund: Beide Formate gleich wirksam, aber objective, performance-basierte Prüfungen (z.B. OSCE) fehlten.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43239488",
+  "journal": "Health Promot Int",
+  "year": "2026",
+  "author": "Wu YC et al.",
+  "pubdate": "31.10.2026",
+  "added": "24.12.2026",
+  "doi": "10.1093/heapro/daag183",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Taiwan; Befund zu Health Literacy als Mediator ist populationsspezifisch, Frage nach Freiwilligenarbeit als Präventionsstrategie aber systemunabhängig",
+  "title": "Ehrenamtliche Arbeit und gesundes Altern: vermittelt Gesundheitskompetenz diesen Zusammenhang?",
+  "sum": "Sekundäranalyse von 120 älteren taiwanischen Freiwilligen in Gemeindezentren; Frage, ob die Stundenanzahl wöchentlicher Freiwilligenarbeit über Gesundheitskompetenz mit erfolgreichem Altern korreliert.",
+  "result": "Höhere wöchentliche Freiwilligenstunden und höhere Gesundheitskompetenz waren unabhängig mit erfolgreichem Altern assoziiert (Modell erklärt 36,9% Varianz, R²=0,369). Indirekte Assoziation durch Gesundheitskompetenz vorhanden (indirekter Effekt=0,0077; 95%-Bootstrap-KI [0,0016; 0,0168]), aber moderat. Direkter Effekt der Freiwilligenstunden blieb signifikant. Autoren bewerten den indirekten Effekt als praktisch gering; Kausalität unklar.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43172843",
+  "journal": "Rev Infirm",
+  "year": "2026",
+  "author": "Savoca A",
+  "pubdate": "01.12.2026",
+  "added": "11.12.2026",
+  "doi": "10.1016/j.revinf.2026.10.026",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich; Ausbildungsstrukturen sind landesspezifisch, aber Problemanalyse zu Integrationslücken ist auf deutschsprachige Systeme übertragbar",
+  "title": "Schulung in therapeutischer Patientenedukation: Ausbildungsangebote und Lücken in Frankreich",
+  "sum": "Narrativer Übersichtsartikel zur Frage, welche Ausbildungsoptionen für therapeutische Patientenedukation (TPE) in Frankreich verfügbar sind – von der 40-Stunden-Basisschulung bis zu universitären Programmen und berufsbegleitender Fortbildung.",
+  "result": "Frankreich bietet ein gestaffeltes System: (1) verbindliche 40-Stunden-Grundausbildung, (2) universitäre Masterstudiengänge mit TPE-Schwerpunkt, (3) Continuing Professional Development Module. Artikel identifiziert Hürden: Mangelnde Integration in die initiale Pflegefachausbildung, keine systematische Finanzierung, Defizite bei interprofessionellen Kooperationen. Konkrete Zahlen zu Teilnehmerzahlen oder Effektivität fehlen; Aussage bleibt qualitativ-deskriptiv (Handlungsbedarf wird identifiziert, nicht gelöst).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43241068",
   "journal": "J Adolesc Health",
   "year": "2026",
