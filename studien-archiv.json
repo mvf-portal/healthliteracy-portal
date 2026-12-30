@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43253082",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Nilsson K et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.2196/93979",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbares Versicherungssystem; digitale Intervention muss für deutschsprachigen Kontext adaptiert werden",
+  "title": "Internetgestützte Schulung stärkt Selbstwirksamkeit bei Transplantationspatienten",
+  "sum": "Schwedische Pilotstudie zur Machbarkeit eines 9-wöchigen internetgestützten Programms mit Psychoedukation und kognitiver Verhaltenstherapie für 30 Nierenpatienten auf der Warteliste.",
+  "result": "Moderate bis große Effektstärken für Selbstwirksamkeit (d=0,67), Krankheitsakzeptanz (d=0,79) und selbstbewertete Gesundheit (d=1,09). Retention und Adhärenz erfüllten Machbarkeitskriterien; Rekrutierung war die Haupthürde mit nur 30 von 359 angesprochenen Patienten.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251722",
+  "journal": "J Hum Nutr Diet",
+  "year": "2027",
+  "author": "Chin YY et al.",
+  "pubdate": "Feb. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/jhn.70397",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Malaysia, qualitativ; Prinzipien für verständliche Patientenschulung (Beteiligung, Praktisches, Flexibilität) auf deutschsprachigen Kontext übertragbar",
+  "title": "Was Dysphagie-Patienten und Fachleute von Schulung erwarten – qualitative Synthese",
+  "sum": "Qualitative Studie mit 18 Fachleuten (Diätassistenten, Logopäden) und 11 Patienten/Angehörigen in Malaysia zu Anforderungen an Ernährungsschulung bei Schluckstörungen.",
+  "result": "Drei übergreifende Themen: (1) Erlebte Erfahrung prägt Lernbedarf; (2) professionelle Grundlagen und Organisationsstrukturen sichern konsistente Versorgung; (3) Zugang zu verständlicher, kulturell relevanter Information, praktischer individualisierter Anleitung, flexiblen Formaten und fortlaufender Unterstützung sind zentral. Integrative Analyse zeigt Konvergenz und komplementäre Perspektiven.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251213",
+  "journal": "BMJ Open Qual",
+  "year": "2026",
+  "author": "van de Sanden L et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1136/bmjoq-2026-004907",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "errata": [],
+  "transfer": "Niederlande/Europa, vergleichbare Governance und Registersysteme; Handlungsrahmen für deutsches Registerwesen übertragbar",
+  "title": "Wie Patienten in Qualitätsregistern mitwirken – Barrieren und Chancen",
+  "sum": "Systematische Übersicht von 16 Studien (2003–2026) über Formen und Effekte der Patientenbeteiligung in Qualitätsregistern für klinische Versorgung.",
+  "result": "Häufigste Partizipationsformen: Governancevertreter, Entwicklung von Qualitätsindikatoren und Co-Design von Patientenmaterialien. Facilitators: etablierte Patientenorganisationen, formale Strukturen, dedizierte Ressourcen. Hauptbarriere: begrenzte Repräsentativität. Effekte auf Registerprozesse dokumentiert, aber auf klinische Outcomes und Patientenergebnisse selten gemessen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43248131",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Beltrán R et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1994952",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA – Kulturspezifisches Modell; Prinzip der narrativen Gesundheitskommunikation auf deutschsprachige Kontexte übertragbar",
+  "title": "Indigene Gesundheitserzählungen erhöhen Engagement und Handlungsabsicht",
+  "sum": "US-Studie mit 119 Native American- und Indigenous-Teilnehmern zur Wirkung digitaler Gesundheitserzählungen basierend auf Oral History (5 Themen: traditionelle Medizin, Achtsamkeit, Bewegung, Ernährung, kulturelle Verbundenheit).",
+  "result": "Mittelwerte der Engagementdimension durchweg hoch (3,17–3,69 auf 4er-Skala). Kulturelle Einbettung und emotionale Involviertheit (Transportation) besonders stark. Über 90% gaben an, Informationen weiterzugeben, zusätzliche Gesundheitsinformation zu suchen oder besprochene Praktiken auszuprobieren.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43246984",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Lasekan OA et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2020383",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Online-Daten; Befund zur geringen Verifikationspraxis bei KI-Gesundheitsinformation global relevant",
+  "title": "KI-Gesundheitsratschläge: Warum Menschen kaum überprüfen und wie Verständnis wächst",
+  "sum": "Analyse von 8.082 öffentlichen Online-Posts (Reddit, Hacker News, Lemmy, Patient.info, OpenAI) von Dezember 2022 bis Oktober 2026 zum kritischen Umgang mit KI-generierten Gesundheitsinformation.",
+  "result": "Nur 21,7% zeigten kritische Indikatoren: diskursive Bewertung (7,8%) überwog prozedurale Überprüfung (Quellenprüfung 2,4%, Ausgabeverifikation 0,8%). Bei 65,4% von 2.183 KI-Konsultationen kein Evaluierungsindikator. Psychische Gesundheit assoziiert mit weniger Verifikation (OR=0,55). Ungeprüfte Akzeptanz überwog geprüfte um 2,5:1. Vertrauen, Überreliance und Ablehnung sind unterschiedliche, kontextabhängige Reaktionen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43244127",
+  "journal": "Womens Health (Lond)",
+  "year": "2026",
+  "author": "Kindred MM et al.",
+  "pubdate": "27.12.2026",
+  "added": "27.12.2026",
+  "doi": "10.1177/17455057261516541",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, niedriges Einkommen; Prinzipien zum modernen Lernformat-Mix (Video, Peer-Support, Gamification) auf vulnerable deutsche Gruppen übertragbar",
+  "title": "Welche Lernformate Schwangere mit niedrigem Einkommen für Stillschulung bevorzugen",
+  "sum": "US-Querschnittsbefragung von 602 schwangeren Personen mit niedrigem Einkommen zur Präferenz für Stillinformationen und Intention zur Nutzung gamifizierter Apps.",
+  "result": "Häufigste Formate: TikTok-Videos (32,9%), WIC-Peer-Counselor (32,1%), Online-Kurse (31,7%), Bücher (29,0%), YouTube (28,6%). Gen Z zeigte höhere Absicht für TikTok als Millennials (p=0,011). Mediane Absicht für Gamification-App: 8 von 10. Jüngeres Alter negativ (B=−0,13, p<0,001) und mehr Arbeitsstunden positiv (B=0,03, p=0,010) mit Gamification-Intention assoziiert. Lücke zwischen bevorzugten und tatsächlich genutzten Formaten.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43250034",
   "journal": "PLoS One",
   "year": "2026",
