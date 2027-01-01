@@ -1,5 +1,135 @@
 [
  {
+  "pmid": "43262370",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Dixon J et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.2196/88795",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Studie, aber Schulungsdesign (empathiebasiert, mobil-zentriert) ist systemunabhängig übertragbar.",
+  "title": "Digitale Gesundheitskompetenz stärken: Trainer-gestützte Schulung zum Patientenportal erhöht Nutzung",
+  "sum": "Quality-Improvement-Studie mit 36 Teilnehmenden (20 Patienten, 16 Begleitpersonen) in US-amerikanischen Fachkliniken zur Wirkung einer trainer-geleiteten Schulung im Umgang mit dem Patientenportal MyChart.",
+  "result": "Nach der Schulung berichteten die meisten Teilnehmenden hohen Komfort mit dem Portal auf Mobilgeräten (61 % sehr komfortabel, 21 % komfortabel). Der Anteil mit aktivem Portalzugang stieg signifikant von 69 % (25/36) vor auf 97 % (35/36) nach der Schulung (McNemar χ²=10,0; p=0,002). Teilnehmende beschrieben das interaktive, hands-on-Format als wertvoll und berichteten gestiegenes Vertrauen und Unabhängigkeit.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43261806",
+  "journal": "Health Expect",
+  "year": "2027",
+  "author": "Yaseen A et al.",
+  "pubdate": "Feb. 2027",
+  "added": "31.12.2026",
+  "doi": "10.1111/hex.70986",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Studie mit Gatekeeping-System; Beteiligungsprinzipien aber universal anwendbar.",
+  "title": "Wie Forschung ethnische Vielfalt in Patientenbeteiligung erreicht: Barrieren und Strategien",
+  "sum": "Qualitative Studie mit 18 britischen Gesundheitsforschern zu ihren Erfahrungen und Strategien bei der Erhöhung ethnischer Vielfalt in der Forschungsbeteiligung und Patient and Public Involvement (PPIE).",
+  "result": "Die Analyse identifizierte drei zentrale Themen: (1) Bewusstsein für systemische Barrieren bei ethnisch vielfältiger Forschung, (2) aktive Anstrengungen zur Entwicklung echter Beziehungen zu ethnisch diversen Gemeinschaften und (3) Navigation zwischen persönlicher Motivation und systematischer Rechenschaftspflicht. Die Studie zeigt, dass Finanzierungsorganisationen Forschende stärker unterstützen müssen und bestehende Ressourcen für inklusive Beteiligung kritisch bewertet werden sollten.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43257896",
+  "journal": "JMIR Cardio",
+  "year": "2026",
+  "author": "Xia A et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.2196/77896",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "USA-Studie mit Underserved-Populationen; Tailoring-Prinzipien aber sprach- und kontextunabhängig.",
+  "title": "Persönliche Text-Nachrichten erhöhen Patient-Engagement bei Herzgesundheit mehr als generische Inhalte",
+  "sum": "Sekundäranalyse einer Pilotstudie mit 87 Teilnehmenden in US-Gesundheitszentren zur Patientenbeteiligung (gemessen an eingehenden Text-Antworten) mit drei Interventionsgruppen: generische Nachrichten, KI-tailored Nachrichten, und tailored Nachrichten plus Apotheker-Unterstützung.",
+  "result": "Durchschnittlich 2,5 eingehende Nachrichten pro Teilnehmendem in vier Wochen. Engagement war höher für Lifestyle-Themen (Ernährung, Bewegung, Gewicht, Schlaf) als für klinische Themen (Blutdruck, Blutzucker, Cholesterin, Adhärenz). Teilnehmende engagierten sich mehr an Wochentagen als Wochenenden (p<0,001). Englischsprachige zeigten höheres Engagement als Spanischsprachige (p=0,03). KI-tailored Gruppe hatte mehr eingehende Nachrichten als generische Gruppe (p=0,04); Apotheker-Hinzufügung war nicht signifikant.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43254908",
+  "journal": "Asian Pac J Cancer Prev",
+  "year": "2026",
+  "author": "Lohwang M et al.",
+  "pubdate": "01.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.31557/APJCP.2026.27.12.4569",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Thailand; Befunde zu Bildung und Schulung universell, aber Einkommens- und Verhütungskontexte sind systemspezifisch.",
+  "title": "Gesundheitskompetenz und Selbstuntersuchung treiben Mammografie-Teilnahme: Studie aus Thailand",
+  "sum": "Querschnittstudie mit 510 Frauen (30–70 Jahre) in Südthailand, davon 255 in Screening- und 255 in Nicht-Screening-Gruppe, zur Rolle von Gesundheitskompetenz und anderen Faktoren bei der Brustkrebsfrüherkennung.",
+  "result": "Frauen im Alter von 45–59 Jahren (AOR=2,04; 95%-KI 1,13–3,70), mit Abitur oder höherer Schulbildung (AOR=2,87; 95%-KI 1,43–5,74) und mit Schulung zur Brustuntersuchung (AOR=22,69; 95%-KI 7,70–65,21) nahmen wahrscheinlicher teil. Geringeres Screening bei nierigem Gesamteinkommen (AOR=0,51; 95%-KI 0,30–0,88), Verhütungsspritzennutzung 1–5 Jahre (AOR=0,53; 95%-KI 0,29–0,95) und niedriger Gesundheitskompetenz (AOR=0,36; 95%-KI 0,23–0,56).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43247512",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Sinanan R et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2013281",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, vergleichbares Alter-Gesundheitssystem; Befunde zu Angst und kritischem Denken sprachunabhängig.",
+  "title": "Digital Health Literacy bei Älteren: Kritisches Denken und digitale Angst sind stärker als technische Fähigkeiten",
+  "sum": "Querschnittsstudie mit Mixed-Methods an 189 Australiern (45–93 Jahre) zur Frage, welche biologischen, psychologischen, sozialen und digitalen Faktoren die wahrgenommene Digital Health Literacy vorhersagen – jenseits von Demografie.",
+  "result": "Das biopsychosozial-digitale Modell erklärte zusätzliche 36 % der Varianz in Digital Health Literacy (nach Demografika). Digitale Exposition (positiv assoziiert) und kritisches Denken (positiv) waren unabhängige Prädiktoren; biologische Limitationen und digitale Angst waren negativ assoziiert. Soziale Unterstützung und Selbsteffizienz erreichten keine statistische Signifikanz. Qualitative Themen spiegelten biologische, psychologische, soziale und Zugangsbarrieren wider.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43245473",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Huo T et al.",
+  "pubdate": "09.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2012353",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Narrative Review, chinesiische Sportkontext; aber Pathway-Logik (Wissen→Vertrauen→Handlung→System) universal.",
+  "title": "Mental Health Literacy reicht nicht: Wie Trainer von Nachwuchssportlern psychische Unterstützung tatsächlich leisten",
+  "sum": "Narrative Review zur Frage, wie Mental Health Literacy von Trainern im Jugendsport in tatsächliche unterstützende Handlung und Weiterleitungen umgesetzt wird – und wo Organisa­tions­barrieren diese blockieren.",
+  "result": "Die Review zeigt: Mental Health Literacy ist notwendig, aber nicht ausreichend. Wissen allein führt nicht zu unterstützendem Verhalten oder effektiver Weiteleitung. Trainings können das Vertrauen der Trainer in Unterstützung und Ressourcenbindung verbessern, aber Vertrauen ≠ nachgewiesene Kompetenz oder abgeschlossene Vernetzung. Proposed ein fünfschrittiger Pathway: MHL → Support Self-Efficacy → Referral Competence → Organisational Systems → Professional Care Access. Künftige Forschung sollte Verhaltensassessment, validierte Referral-Kompetenzmessungen und Implementierungsansätze priorisieren.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43057369",
+  "journal": "Contemp Clin Trials",
+  "year": "2026",
+  "author": "Kjeldsen T et al.",
+  "pubdate": "19.11.2026",
+  "added": "19.11.2026",
+  "doi": "10.1016/j.cct.2026.108535",
+  "pubtype": [
+   "Clinical Trial Protocol",
+   "Comparative Study",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, skandinavisches Versicherungssystem; Schulungsformat auf deutsches Gatekeeping-System übertragbar.",
+  "title": "Schulung plus Krafttraining gegen Hüftarthrose: Wirkung auf Funktion und Knorpel",
+  "sum": "Randomisierter Protokoll einer skandinavischen Multicenterstudie mit 150 Patienten mit Hüftarthrose, die Schulung allein (EDU) mit Schulung plus zwölf Monate angeleitetes Krafttraining (PRT) vergleicht.",
+  "result": "Primäre klinische Endpunkte sind die Veränderung in der Hüftfunktion (Hip Disability and Osteoarthritis Outcome Score, Aktivitäten des täglichen Lebens) und der Knorpelintegrität (T2-Relaxationszeit-Mapping) nach 12 Monaten. Die Studie soll klären, ob progressives Krafttraining eine notwendige Ergänzung zur umfassenden Schulung darstellt.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43258041",
   "journal": "Nurs Open",
   "year": "2027",

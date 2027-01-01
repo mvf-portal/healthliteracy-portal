@@ -2452,68 +2452,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "1. Jan. 2027, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Nurs Open", year:"2027", pmid:"43258041",
-    author:"Yaseen MM et al.", pubdate:"Jan. 2027",
-    added:"30.12.2026", doi:"10.1002/nop2.71182",
+    journal:"Health Expect", year:"2027", pmid:"43261806",
+    author:"Yaseen A et al.", pubdate:"Feb. 2027",
+    added:"31.12.2026", doi:"10.1111/hex.70986",
     pubtype:["Journal Article"], errata:[],
-    title:"Wie Patient Engagement durch Selbstmanagement zu weniger Symptomen führt: Mechanismus beim Karpaltunnelsyndrom",
-    sum:"Querschnittstudie mit 250 ägyptischen Patienten mit Karpaltunnelsyndrom, die untersucht, ob Selbstmanagement-Praktiken die Assoziation zwischen Patient Engagement und Symptombelastung teilweise erklären.",
-    result:"Höheres Patient Engagement war mit mehr Selbstmanagement-Praktiken und niedrigerer Symptombelastung assoziiert (r für Engagement-Symptome: signifikant negativ). Selbstmanagement erklärte eine substanzielle Proportion der Assoziation zwischen Engagement und Symptomen statistisch. Die Studie ist querschnittlich und etabliert keine Kausalität, zeigt aber, dass Teach-Back und strukturiertes Zielsetzen durch Pflegekräfte helfen könnten, Engagement in Adhärenz zu übersetzen.",
-    transfer:"Ägypten; Findings zur Pflegekommunikation auf deutsches Setting übertragbar"
+    title:"Wie Forschung ethnische Vielfalt in Patientenbeteiligung erreicht: Barrieren und Strategien",
+    sum:"Qualitative Studie mit 18 britischen Gesundheitsforschern zu ihren Erfahrungen und Strategien bei der Erhöhung ethnischer Vielfalt in der Forschungsbeteiligung und Patient and Public Involvement (PPIE).",
+    result:"Die Analyse identifizierte drei zentrale Themen: (1) Bewusstsein für systemische Barrieren bei ethnisch vielfältiger Forschung, (2) aktive Anstrengungen zur Entwicklung echter Beziehungen zu ethnisch diversen Gemeinschaften und (3) Navigation zwischen persönlicher Motivation und systematischer Rechenschaftspflicht. Die Studie zeigt, dass Finanzierungsorganisationen Forschende stärker unterstützen müssen und bestehende Ressourcen für inklusive Beteiligung kritisch bewertet werden sollten.",
+    transfer:"UK-Studie mit Gatekeeping-System; Beteiligungsprinzipien aber universal anwendbar."
   },
   {
-    journal:"Nurs Open", year:"2027", pmid:"43255273",
-    author:"Widiyaningsih et al.", pubdate:"Jan. 2027",
-    added:"30.12.2026", doi:"10.1002/nop2.71165",
+    journal:"JMIR Form Res", year:"2026", pmid:"43262370",
+    author:"Dixon J et al.", pubdate:"31.12.2026",
+    added:"31.12.2026", doi:"10.2196/88795",
     pubtype:["Journal Article"], errata:[],
-    title:"Dementia Literacy bei ausländischen Pflegekräften: Welche Faktoren spielen eine Rolle?",
-    sum:"Querschnittsbefragung von 250 indonesischen Pflegekräften in Taiwan zu ihrer Demenz-Gesundheitskompetenz (wissenschaftlich, Haltung, Informationszugang), um soziodemografische und Lernfaktoren zu identifizieren, die mit Literacy-Dimensionen assoziiert sind.",
-    result:"Mittlere Scores: DKAS-INA 16,70±6,10 (Wissensskala), DAS-INA 86,21±10,31 (Haltung), CAAASI-Dem-INA 71,95±13,32 (Informationszugang). Frühere Demenz-Pflegeerfahrung war mit höherer wissenschaftlicher Literacy assoziiert; längerer Taiwanaufenthalt mit besseren Haltungen; Abhängigkeit von Familie/Freunden statt Fachleuten mit niedrigerer Haltungs-Literacy; älteres Alter mit niedrigerem Informationszugang. Dies zeigt, dass kultursensible und mehrsprachige Schulung kritisch ist.",
-    transfer:"Taiwan, aber Erkenntnisse zu Migranten-Gesundheitskompetenz auf deutsches Pflegekräfte-Setting übertragbar"
+    title:"Digitale Gesundheitskompetenz stärken: Trainer-gestützte Schulung zum Patientenportal erhöht Nutzung",
+    sum:"Quality-Improvement-Studie mit 36 Teilnehmenden (20 Patienten, 16 Begleitpersonen) in US-amerikanischen Fachkliniken zur Wirkung einer trainer-geleiteten Schulung im Umgang mit dem Patientenportal MyChart.",
+    result:"Nach der Schulung berichteten die meisten Teilnehmenden hohen Komfort mit dem Portal auf Mobilgeräten (61 % sehr komfortabel, 21 % komfortabel). Der Anteil mit aktivem Portalzugang stieg signifikant von 69 % (25/36) vor auf 97 % (35/36) nach der Schulung (McNemar χ²=10,0; p=0,002). Teilnehmende beschrieben das interaktive, hands-on-Format als wertvoll und berichteten gestiegenes Vertrauen und Unabhängigkeit.",
+    transfer:"USA-Studie, aber Schulungsdesign (empathiebasiert, mobil-zentriert) ist systemunabhängig übertragbar."
   },
   {
-    journal:"Scand J Prim Health Care", year:"2026", pmid:"43254037",
-    author:"Eriksson J et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.1080/02813432.2026.2780629",
-    pubtype:["Journal Article"], errata:[],
-    title:"Wie Adipositas-Plattformen im Netz informieren: Diskursanalyse kommerzieller Gesundheitskommunikation",
-    sum:"Qualitative Diskursanalyse der Online-Kommunikation zweier schwedischer digitaler Gesundheitsdienstleister zur Gewichtsabnahme und Adipositas-Medikamenten, um zu untersuchen, wie medizinische Behandlungen dargestellt werden.",
-    result:"Die Analyse identifizierte vier Diskurse: Gemeinschaft und Unterstützung, Gesundheitskommunikation in der Grauzone, digitale Distanz als Verkaufsargument und geschlechtsspezifische Unterschiede. Die Kommunikation rahmte medizinische Behandlung primär durch eine kommerzielle Linse, mit begrenztem Fokus auf Adipositas als chronische Erkrankung und verschwommenen Grenzen zwischen Gesundheitsinformation und Marketing. Dies unterminiert informierte Entscheidungsfindung und Patient Empowerment.",
-    transfer:"Schweden, digitale Versorgungsstrukturen ähnlich deutschem Direktzugang zu Online-Praxen"
+    journal:"JMIR Cardio", year:"2026", pmid:"43257896",
+    author:"Xia A et al.", pubdate:"30.12.2026",
+    added:"30.12.2026", doi:"10.2196/77896",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Persönliche Text-Nachrichten erhöhen Patient-Engagement bei Herzgesundheit mehr als generische Inhalte",
+    sum:"Sekundäranalyse einer Pilotstudie mit 87 Teilnehmenden in US-Gesundheitszentren zur Patientenbeteiligung (gemessen an eingehenden Text-Antworten) mit drei Interventionsgruppen: generische Nachrichten, KI-tailored Nachrichten, und tailored Nachrichten plus Apotheker-Unterstützung.",
+    result:"Durchschnittlich 2,5 eingehende Nachrichten pro Teilnehmendem in vier Wochen. Engagement war höher für Lifestyle-Themen (Ernährung, Bewegung, Gewicht, Schlaf) als für klinische Themen (Blutdruck, Blutzucker, Cholesterin, Adhärenz). Teilnehmende engagierten sich mehr an Wochentagen als Wochenenden (p&lt;0,001). Englischsprachige zeigten höheres Engagement als Spanischsprachige (p=0,03). KI-tailored Gruppe hatte mehr eingehende Nachrichten als generische Gruppe (p=0,04); Apotheker-Hinzufügung war nicht signifikant.",
+    transfer:"USA-Studie mit Underserved-Populationen; Tailoring-Prinzipien aber sprach- und kontextunabhängig."
   },
   {
-    journal:"JMIR Form Res", year:"2026", pmid:"43224900",
-    author:"Chlabicz M et al.", pubdate:"21.12.2026",
-    added:"22.12.2026", doi:"10.2196/107938",
+    journal:"Front Public Health", year:"2026", pmid:"43247512",
+    author:"Sinanan R et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2013281",
     pubtype:["Journal Article"], errata:[],
-    title:"Glaubwürdigkeit von Gesundheitsinformationen im Web beurteilen: Validiertes Annotationsprotokoll",
-    sum:"Entwicklung und Validierung eines Protokolls (MedIC-Methode) zur Beurteilung der Glaubwürdigkeit kurzer Gesundheitsinformationen aus dem Web, basierend auf evidenzbasierter Medizin und angewendet auf 3.957 Textproben zu COVID-19 und Hypercholesterinämie.",
-    result:"Nach drei Iterationen erreichte das Protokoll einen Fleiss-κ-Wert von 0,43 (moderate Übereinstimmung zwischen medizinischen Experten). Das Verfahren kann in Crowdsourcing angewendet werden und bietet einen Startpunkt zur Erkennung von Online-Gesundheitsdesinformation, auch wenn die Übereinstimmung verbesserungsbedürftig ist.",
-    transfer:"Polen, europäische Daten; Methode sprachunabhängig auf deutschsprachige Inhalte übertragbar"
+    title:"Digital Health Literacy bei Älteren: Kritisches Denken und digitale Angst sind stärker als technische Fähigkeiten",
+    sum:"Querschnittsstudie mit Mixed-Methods an 189 Australiern (45–93 Jahre) zur Frage, welche biologischen, psychologischen, sozialen und digitalen Faktoren die wahrgenommene Digital Health Literacy vorhersagen – jenseits von Demografie.",
+    result:"Das biopsychosozial-digitale Modell erklärte zusätzliche 36 % der Varianz in Digital Health Literacy (nach Demografika). Digitale Exposition (positiv assoziiert) und kritisches Denken (positiv) waren unabhängige Prädiktoren; biologische Limitationen und digitale Angst waren negativ assoziiert. Soziale Unterstützung und Selbsteffizienz erreichten keine statistische Signifikanz. Qualitative Themen spiegelten biologische, psychologische, soziale und Zugangsbarrieren wider.",
+    transfer:"Australien, vergleichbares Alter-Gesundheitssystem; Befunde zu Angst und kritischem Denken sprachunabhängig."
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43247664",
-    author:"Liu Z et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.1991948",
-    pubtype:["Journal Article"], errata:[],
-    title:"Verringert Internetnutzung Health-Literacy-Barrieren beim Zugang zu Versorgung?",
-    sum:"Analyse von Daten aus der chinesischen Bevölkerungsbefragung (CGSS 2021) zu 10.293 Erwachsenen, um zu untersuchen, ob Internetnutzung Health-Literacy-bedingte Zugangsbarrieren zur Gesundheitsversorgung vermindert.",
-    result:"Internetnutzer berichteten signifikant weniger Informations- und Kommunikationsbarrieren als Nichtnutzer. Die Assoziation war stärker bei höherer Nutzungsfrequenz und ausgeprägter bei Landbevölkerung und älteren Erwachsenen. Mediation durch Mandarin-Hör- und Sprechfähigkeit und Lernfrequenz war signifikant. Dies deutet, dass Internetzugang und digitale Kompetenz besonders für ältere und ländliche Bevölkerung Health-Literacy-Barrieren reduzieren können.",
-    transfer:"China, aber Mechanismus auf deutsche Situation mit Altern und digitalem Divide übertragbar"
+    journal:"Front Public Health", year:"2026", pmid:"43245473",
+    author:"Huo T et al.", pubdate:"09.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2012353",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Mental Health Literacy reicht nicht: Wie Trainer von Nachwuchssportlern psychische Unterstützung tatsächlich leisten",
+    sum:"Narrative Review zur Frage, wie Mental Health Literacy von Trainern im Jugendsport in tatsächliche unterstützende Handlung und Weiterleitungen umgesetzt wird – und wo Organisa­tions­barrieren diese blockieren.",
+    result:"Die Review zeigt: Mental Health Literacy ist notwendig, aber nicht ausreichend. Wissen allein führt nicht zu unterstützendem Verhalten oder effektiver Weiteleitung. Trainings können das Vertrauen der Trainer in Unterstützung und Ressourcenbindung verbessern, aber Vertrauen ≠ nachgewiesene Kompetenz oder abgeschlossene Vernetzung. Proposed ein fünfschrittiger Pathway: MHL → Support Self-Efficacy → Referral Competence → Organisational Systems → Professional Care Access. Künftige Forschung sollte Verhaltensassessment, validierte Referral-Kompetenzmessungen und Implementierungsansätze priorisieren.",
+    transfer:"Narrative Review, chinesiische Sportkontext; aber Pathway-Logik (Wissen→Vertrauen→Handlung→System) universal."
   },
   {
-    journal:"J Nurs Manag", year:"2026", pmid:"43244575",
-    author:"Shin S et al.", pubdate:"2026",
-    added:"28.12.2026", doi:"10.1155/jonm/3483948",
+    journal:"Asian Pac J Cancer Prev", year:"2026", pmid:"43254908",
+    author:"Lohwang M et al.", pubdate:"01.12.2026",
+    added:"30.12.2026", doi:"10.31557/APJCP.2026.27.12.4569",
     pubtype:["Journal Article"], errata:[],
-    title:"eHealth Literacy führt über Gesundheitsverhalten zu erfolgreichem Altern: Strukturmodell",
-    sum:"Querschnittsstudie mit 230 südkoreanischen Erwachsenen (50–69 Jahre) mit Strukturgleichungsmodell zur Untersuchung direkter und indirekter Pfade von eHealth Literacy, Selbstwirksamkeit und Online-Informationssuche zu gesundheitsförderndem Verhalten und erfolgreichem Altern.",
-    result:"eHealth Literacy war signifikant positiv assoziiert mit Online-Informationssuche (β=0,57; p&lt;0,001), die wiederum mit gesundheitsförderndem Verhalten verbunden war (β=0,59; p&lt;0,001). Gesundheitsförderliches Verhalten zeigte die stärkste Direktassoziation mit erfolgreichem Altern (β=0,70; p&lt;0,001). eHealth Literacy hatte signifikante indirekte Assoziation mit erfolgreichem Altern über die Sequenz Online-Suche und Verhalten (β=0,24; p&lt;0,001).",
-    transfer:"Südkorea, aber demografische Struktur und Versorgung ähnlich Deutschland"
+    title:"Gesundheitskompetenz und Selbstuntersuchung treiben Mammografie-Teilnahme: Studie aus Thailand",
+    sum:"Querschnittstudie mit 510 Frauen (30–70 Jahre) in Südthailand, davon 255 in Screening- und 255 in Nicht-Screening-Gruppe, zur Rolle von Gesundheitskompetenz und anderen Faktoren bei der Brustkrebsfrüherkennung.",
+    result:"Frauen im Alter von 45–59 Jahren (AOR=2,04; 95%-KI 1,13–3,70), mit Abitur oder höherer Schulbildung (AOR=2,87; 95%-KI 1,43–5,74) und mit Schulung zur Brustuntersuchung (AOR=22,69; 95%-KI 7,70–65,21) nahmen wahrscheinlicher teil. Geringeres Screening bei nierigem Gesamteinkommen (AOR=0,51; 95%-KI 0,30–0,88), Verhütungsspritzennutzung 1–5 Jahre (AOR=0,53; 95%-KI 0,29–0,95) und niedriger Gesundheitskompetenz (AOR=0,36; 95%-KI 0,23–0,56).",
+    transfer:"Thailand; Befunde zu Bildung und Schulung universell, aber Einkommens- und Verhütungskontexte sind systemspezifisch."
+  },
+  {
+    journal:"Contemp Clin Trials", year:"2026", pmid:"43057369",
+    author:"Kjeldsen T et al.", pubdate:"19.11.2026",
+    added:"19.11.2026", doi:"10.1016/j.cct.2026.108535",
+    pubtype:["Clinical Trial Protocol", "Comparative Study", "Journal Article"], errata:[],
+    title:"Schulung plus Krafttraining gegen Hüftarthrose: Wirkung auf Funktion und Knorpel",
+    sum:"Randomisierter Protokoll einer skandinavischen Multicenterstudie mit 150 Patienten mit Hüftarthrose, die Schulung allein (EDU) mit Schulung plus zwölf Monate angeleitetes Krafttraining (PRT) vergleicht.",
+    result:"Primäre klinische Endpunkte sind die Veränderung in der Hüftfunktion (Hip Disability and Osteoarthritis Outcome Score, Aktivitäten des täglichen Lebens) und der Knorpelintegrität (T2-Relaxationszeit-Mapping) nach 12 Monaten. Die Studie soll klären, ob progressives Krafttraining eine notwendige Ergänzung zur umfassenden Schulung darstellt.",
+    transfer:"Dänemark, skandinavisches Versicherungssystem; Schulungsformat auf deutsches Gatekeeping-System übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2524,7 +2534,7 @@ const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#healthliteracy";
 const RADAR_EIGENES = 5;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-02-15"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-01", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2538,10 +2548,10 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "31.12.2026";
+const NEWS_STAND = "01.01.2027";
 const NEWS = [
   {titel:"Gemeinschaftsmarke „Die Gesundheitsinstitute“: BMG bündelt Kommunikation", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/gemeinschaftsmarke-die-gesundheitsinstitute-bmg-buendelt-kommunikation/"},
-  {titel:"Gefährliche Fehlinformationen: Auf TikTok werden psychische Erkrankungen oft falsch dargestellt", datum:"2026-04-07", url:"https://www.monitor-versorgungsforschung.de/news/gefaehrliche-fehlinformationen-auf-tiktok-werden-psychische-erkrankungen-oft-falsch-dargestellt/"},
+  {titel:"mhplus-Studie: Widersprüchliche Gesundheitsinfos verunsichern", datum:"2026-11-12", url:"https://www.monitor-versorgungsforschung.de/news/mhplus-studie-widerspruechliche-gesundheitsinfos-verunsichern/"},
 ];
 // === NEWS-BLOCK-ENDE ===
 
