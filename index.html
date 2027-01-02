@@ -2457,78 +2457,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "1. Jan. 2027, 05:01 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Health Expect", year:"2027", pmid:"43261806",
-    author:"Yaseen A et al.", pubdate:"Feb. 2027",
-    added:"31.12.2026", doi:"10.1111/hex.70986",
+    journal:"BMJ Open", year:"2026", pmid:"43263539",
+    author:"Quennesson T et al.", pubdate:"31.12.2026",
+    added:"31.12.2026", doi:"10.1136/bmjopen-2026-129545",
+    pubtype:["Journal Article", "Scoping Review"], errata:[],
+    title:"Zahngesundheit: Health Literacy wird gemessen, aber kaum als Rahmen für Interventionen genutzt",
+    sum:"Scoping Review über 45 Studien (2005–2026), wie Health Literacy in Mundgesundheitserziehung und -förderung eingesetzt wird.",
+    result:"73,3% der Studien nutzten Health Literacy als Bewertungsinstrument für Programme, aber nur 26,7% als konzeptionellen Rahmen für Interventionsdesign. Von 33 Studien mit HL-Messung verwendeten 21 validierte Instrumente (häufig REALD-30, OHLAQ oder HLDS-14), 12 ad-hoc-Fragebögen. Nur 17,8% erwähnten HL überhaupt; 4,4% bewerteten schriftliche Materialien damit. Das Feld misst ein Konzept, das es selten definiert.",
+    transfer:"Internationale Evidenz, Definitionslücken und Messungleichgewicht sind feldübergreifend"
+  },
+  {
+    journal:"Top Spinal Cord Inj Rehabil", year:"2026", pmid:"43229947",
+    author:"Auh E et al.", pubdate:"21.12.2026",
+    added:"23.12.2026", doi:"10.46292/sci26-00049",
     pubtype:["Journal Article"], errata:[],
-    title:"Wie Forschung ethnische Vielfalt in Patientenbeteiligung erreicht: Barrieren und Strategien",
-    sum:"Qualitative Studie mit 18 britischen Gesundheitsforschern zu ihren Erfahrungen und Strategien bei der Erhöhung ethnischer Vielfalt in der Forschungsbeteiligung und Patient and Public Involvement (PPIE).",
-    result:"Die Analyse identifizierte drei zentrale Themen: (1) Bewusstsein für systemische Barrieren bei ethnisch vielfältiger Forschung, (2) aktive Anstrengungen zur Entwicklung echter Beziehungen zu ethnisch diversen Gemeinschaften und (3) Navigation zwischen persönlicher Motivation und systematischer Rechenschaftspflicht. Die Studie zeigt, dass Finanzierungsorganisationen Forschende stärker unterstützen müssen und bestehende Ressourcen für inklusive Beteiligung kritisch bewertet werden sollten.",
-    transfer:"UK-Studie mit Gatekeeping-System; Beteiligungsprinzipien aber universal anwendbar."
+    title:"Menstruationsbetreuung nach Rückenmarksverletzung: Massive Lücken in Patientenaufklärung",
+    sum:"Querschnittsstudie zur Frage, wie Frauen mit Rückenmarksverletzung ihre Menstruation managen und welche Informationen sie dazu erhalten.",
+    result:"Von 70 Befragten berichteten 77% (54/70) von verstärkten Menstruationsbeschwerden nach der Verletzung, aber nur 24% (17/70) erhielten Informationen zum Menstruationsmanagement aus irgendeiner Quelle. Die meisten nutzten begrenzte Methoden, teilweise mit negativen Folgen für die Knochendichte. Massive Versorgungslücken in der Patientenaufklärung wurden identifiziert.",
+    transfer:"USA, Defizit in Patientenaufklärung ist systemübergreifend relevant"
   },
   {
-    journal:"JMIR Form Res", year:"2026", pmid:"43262370",
-    author:"Dixon J et al.", pubdate:"31.12.2026",
-    added:"31.12.2026", doi:"10.2196/88795",
+    journal:"Front Public Health", year:"2026", pmid:"43264065",
+    author:"Liu R", pubdate:"17.12.2026",
+    added:"01.01.2027", doi:"10.3389/fpubh.2026.1981883",
     pubtype:["Journal Article"], errata:[],
-    title:"Digitale Gesundheitskompetenz stärken: Trainer-gestützte Schulung zum Patientenportal erhöht Nutzung",
-    sum:"Quality-Improvement-Studie mit 36 Teilnehmenden (20 Patienten, 16 Begleitpersonen) in US-amerikanischen Fachkliniken zur Wirkung einer trainer-geleiteten Schulung im Umgang mit dem Patientenportal MyChart.",
-    result:"Nach der Schulung berichteten die meisten Teilnehmenden hohen Komfort mit dem Portal auf Mobilgeräten (61 % sehr komfortabel, 21 % komfortabel). Der Anteil mit aktivem Portalzugang stieg signifikant von 69 % (25/36) vor auf 97 % (35/36) nach der Schulung (McNemar χ²=10,0; p=0,002). Teilnehmende beschrieben das interaktive, hands-on-Format als wertvoll und berichteten gestiegenes Vertrauen und Unabhängigkeit.",
-    transfer:"USA-Studie, aber Schulungsdesign (empathiebasiert, mobil-zentriert) ist systemunabhängig übertragbar."
+    title:"Digitale Kompetenz fördert körperliche Aktivität vor allem über Smart-Fitness-Apps, aber nicht gleich für alle",
+    sum:"Online-Befragung von 12.680 chinesischen Internetnutzern, die Smart-Fitness-Technologien nutzten, zur Vermittlung zwischen wahrgenommener digitaler Literacy, Smart-Fitness-Engagement und körperlicher Aktivität; Test von Einkommens- und Regionaleffekten.",
+    result:"Die wahrgenommene digitale Literacy war mit körperlicher Aktivität hauptsächlich indirekt über Smart-Fitness-Engagement assoziiert: Der Koeffizient für digitale Literacy wurde um 87,7% abgeschwächt (β=0,050), während Smart-Fitness-Engagement der dominante Prädiktor war (β=0,792). Bootstrap-Vermittlung bestätigte den indirekten Effekt (Anteil vermittelt=87,7%). Die Assoziation war jedoch stärker bei Hocheinkommensindividuen und in Ostchina als bei Niedrigeinkommensindividuen und Westchina – trotz vergleichbarer digitaler Literacy. Eine Konversionskluft in der Umwandlung von Literalität in Engagement wurde identifiziert.",
+    transfer:"China, Ungleichheiten in Ressourcenzugang sind über Systeme hinweg relevant"
   },
   {
-    journal:"JMIR Cardio", year:"2026", pmid:"43257896",
-    author:"Xia A et al.", pubdate:"30.12.2026",
-    added:"30.12.2026", doi:"10.2196/77896",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"Persönliche Text-Nachrichten erhöhen Patient-Engagement bei Herzgesundheit mehr als generische Inhalte",
-    sum:"Sekundäranalyse einer Pilotstudie mit 87 Teilnehmenden in US-Gesundheitszentren zur Patientenbeteiligung (gemessen an eingehenden Text-Antworten) mit drei Interventionsgruppen: generische Nachrichten, KI-tailored Nachrichten, und tailored Nachrichten plus Apotheker-Unterstützung.",
-    result:"Durchschnittlich 2,5 eingehende Nachrichten pro Teilnehmendem in vier Wochen. Engagement war höher für Lifestyle-Themen (Ernährung, Bewegung, Gewicht, Schlaf) als für klinische Themen (Blutdruck, Blutzucker, Cholesterin, Adhärenz). Teilnehmende engagierten sich mehr an Wochentagen als Wochenenden (p&lt;0,001). Englischsprachige zeigten höheres Engagement als Spanischsprachige (p=0,03). KI-tailored Gruppe hatte mehr eingehende Nachrichten als generische Gruppe (p=0,04); Apotheker-Hinzufügung war nicht signifikant.",
-    transfer:"USA-Studie mit Underserved-Populationen; Tailoring-Prinzipien aber sprach- und kontextunabhängig."
+    journal:"J Vis Exp", year:"2026", pmid:"43257245",
+    author:"Luo X et al.", pubdate:"11.12.2026",
+    added:"30.12.2026", doi:"10.3791/74099",
+    pubtype:["Journal Article", "Video-Audio Media", "Randomized Controlled Trial"], errata:[],
+    title:"Strukturierte Schulung und Checklisten verbessern Blutzuckerkontrolle bei Typ-2-Diabetes",
+    sum:"Randomisierte Studie zur Wirkung von Pflegekräfte-koordinierter Betreuung mit strukturierter Schulung und Entscheidungshilfen bei Erwachsenen mit Typ-2-Diabetes.",
+    result:"Die Interventionsgruppe erreichte eine um 6,85 Prozentpunkte (95%-KI 4,51–9,18) bessere Blutzuckerzeit im Zielbereich. Bei der Schilddrüsenbehandlung oder -überweisung zeigten sich Unterschiede von 40,3 Prozentpunkten (95%-KI 9,1–65,4; p=0,025). Die Ergebnisse deuten auf kurzfristige Vorteile des kombinierten Ansatzes hin.",
+    transfer:"China, ähnliche Schulungsstrukturen übertragbar auf deutsche Ambulanzen"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43247512",
-    author:"Sinanan R et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.2013281",
+    journal:"Front Public Health", year:"2026", pmid:"43247765",
+    author:"Lin A", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2007908",
     pubtype:["Journal Article"], errata:[],
-    title:"Digital Health Literacy bei Älteren: Kritisches Denken und digitale Angst sind stärker als technische Fähigkeiten",
-    sum:"Querschnittsstudie mit Mixed-Methods an 189 Australiern (45–93 Jahre) zur Frage, welche biologischen, psychologischen, sozialen und digitalen Faktoren die wahrgenommene Digital Health Literacy vorhersagen – jenseits von Demografie.",
-    result:"Das biopsychosozial-digitale Modell erklärte zusätzliche 36 % der Varianz in Digital Health Literacy (nach Demografika). Digitale Exposition (positiv assoziiert) und kritisches Denken (positiv) waren unabhängige Prädiktoren; biologische Limitationen und digitale Angst waren negativ assoziiert. Soziale Unterstützung und Selbsteffizienz erreichten keine statistische Signifikanz. Qualitative Themen spiegelten biologische, psychologische, soziale und Zugangsbarrieren wider.",
-    transfer:"Australien, vergleichbares Alter-Gesundheitssystem; Befunde zu Angst und kritischem Denken sprachunabhängig."
+    title:"Digitale Gesundheitskompetenz verringert Fertilitätsängstlichkeit durch besseres Wissen",
+    sum:"Pfadanalyse bei 1.050 chinesischen Studierenden (60 Klassen) zur Assoziation zwischen digitaler Health Literacy, Fertilitätswissen, sozialer Unterstützung und Fertilitäts- oder Heiratsangst.",
+    result:"Digitale Health Literacy war mit geringerer Fertilitätsangst (β negativer Richtung) und mit höherem Fertilitätswissen assoziiert. Der indirekte Effekt über Wissen war signifikant für Fertilitätsangst (nicht für Heiratsangst). Frauen berichteten höhere Fertilitätsangst als Männer; Pfade waren geschlechtlich vergleichbar. Bei höherer wahrgenommener sozialer Unterstützung war der Effekt stärker. Sensitivitätsanalysen bestätigten die Befunde.",
+    transfer:"China, Vermittlung durch Wissenserwerb ist universell relevant"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43245473",
-    author:"Huo T et al.", pubdate:"09.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.2012353",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Mental Health Literacy reicht nicht: Wie Trainer von Nachwuchssportlern psychische Unterstützung tatsächlich leisten",
-    sum:"Narrative Review zur Frage, wie Mental Health Literacy von Trainern im Jugendsport in tatsächliche unterstützende Handlung und Weiterleitungen umgesetzt wird – und wo Organisa­tions­barrieren diese blockieren.",
-    result:"Die Review zeigt: Mental Health Literacy ist notwendig, aber nicht ausreichend. Wissen allein führt nicht zu unterstützendem Verhalten oder effektiver Weiteleitung. Trainings können das Vertrauen der Trainer in Unterstützung und Ressourcenbindung verbessern, aber Vertrauen ≠ nachgewiesene Kompetenz oder abgeschlossene Vernetzung. Proposed ein fünfschrittiger Pathway: MHL → Support Self-Efficacy → Referral Competence → Organisational Systems → Professional Care Access. Künftige Forschung sollte Verhaltensassessment, validierte Referral-Kompetenzmessungen und Implementierungsansätze priorisieren.",
-    transfer:"Narrative Review, chinesiische Sportkontext; aber Pathway-Logik (Wissen→Vertrauen→Handlung→System) universal."
-  },
-  {
-    journal:"Asian Pac J Cancer Prev", year:"2026", pmid:"43254908",
-    author:"Lohwang M et al.", pubdate:"01.12.2026",
-    added:"30.12.2026", doi:"10.31557/APJCP.2026.27.12.4569",
-    pubtype:["Journal Article"], errata:[],
-    title:"Gesundheitskompetenz und Selbstuntersuchung treiben Mammografie-Teilnahme: Studie aus Thailand",
-    sum:"Querschnittstudie mit 510 Frauen (30–70 Jahre) in Südthailand, davon 255 in Screening- und 255 in Nicht-Screening-Gruppe, zur Rolle von Gesundheitskompetenz und anderen Faktoren bei der Brustkrebsfrüherkennung.",
-    result:"Frauen im Alter von 45–59 Jahren (AOR=2,04; 95%-KI 1,13–3,70), mit Abitur oder höherer Schulbildung (AOR=2,87; 95%-KI 1,43–5,74) und mit Schulung zur Brustuntersuchung (AOR=22,69; 95%-KI 7,70–65,21) nahmen wahrscheinlicher teil. Geringeres Screening bei nierigem Gesamteinkommen (AOR=0,51; 95%-KI 0,30–0,88), Verhütungsspritzennutzung 1–5 Jahre (AOR=0,53; 95%-KI 0,29–0,95) und niedriger Gesundheitskompetenz (AOR=0,36; 95%-KI 0,23–0,56).",
-    transfer:"Thailand; Befunde zu Bildung und Schulung universell, aber Einkommens- und Verhütungskontexte sind systemspezifisch."
-  },
-  {
-    journal:"Contemp Clin Trials", year:"2026", pmid:"43057369",
-    author:"Kjeldsen T et al.", pubdate:"19.11.2026",
-    added:"19.11.2026", doi:"10.1016/j.cct.2026.108535",
-    pubtype:["Clinical Trial Protocol", "Comparative Study", "Journal Article"], errata:[],
-    title:"Schulung plus Krafttraining gegen Hüftarthrose: Wirkung auf Funktion und Knorpel",
-    sum:"Randomisierter Protokoll einer skandinavischen Multicenterstudie mit 150 Patienten mit Hüftarthrose, die Schulung allein (EDU) mit Schulung plus zwölf Monate angeleitetes Krafttraining (PRT) vergleicht.",
-    result:"Primäre klinische Endpunkte sind die Veränderung in der Hüftfunktion (Hip Disability and Osteoarthritis Outcome Score, Aktivitäten des täglichen Lebens) und der Knorpelintegrität (T2-Relaxationszeit-Mapping) nach 12 Monaten. Die Studie soll klären, ob progressives Krafttraining eine notwendige Ergänzung zur umfassenden Schulung darstellt.",
-    transfer:"Dänemark, skandinavisches Versicherungssystem; Schulungsformat auf deutsches Gatekeeping-System übertragbar."
+    journal:"J Vis Exp", year:"2026", pmid:"43257119",
+    author:"Cheng J et al.", pubdate:"27.11.2026",
+    added:"30.12.2026", doi:"10.3791/72988",
+    pubtype:["Journal Article", "Video-Audio Media"], errata:[],
+    title:"Strukturierte Schulung nach Wirbelbruch senkt Behinderung und verbessert Lebensqualität",
+    sum:"Retrospektive matched Kohortenstudie zur Wirkung von strukturierter Schulung (ESPCS-Methode) kombiniert mit progressiver Rehabilitationspflege nach Kyphoplastie bei älteren Patienten mit osteoporotischen Wirbelkörperfrakturen.",
+    result:"In der Interventionsgruppe (n=75) betrug der Oswestry Disability Index (ODI) nach einem Monat 17,15±1,23 vs. 22,99±1,76 in der Kontrollgruppe, Differenz –5,84 (95%-KI –6,19 bis –5,49; p&lt;0,001). Wissen, Gesundheitsverhalten, alltägliche Aktivitäten und vier Lebensqualitätsdomänen waren höher; Schlafstörungen niedriger. Design ist retrospektiv und nichtrandomiisiert; Follow-up nur ein Monat.",
+    transfer:"China, Schulungsformate sind auf deutsche Kliniken übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2553,7 +2543,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "01.01.2027";
+const NEWS_STAND = "02.01.2027";
 const NEWS = [
   {titel:"Gemeinschaftsmarke „Die Gesundheitsinstitute“: BMG bündelt Kommunikation", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/gemeinschaftsmarke-die-gesundheitsinstitute-bmg-buendelt-kommunikation/"},
   {titel:"mhplus-Studie: Widersprüchliche Gesundheitsinfos verunsichern", datum:"2026-11-12", url:"https://www.monitor-versorgungsforschung.de/news/mhplus-studie-widerspruechliche-gesundheitsinfos-verunsichern/"},
